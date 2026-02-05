@@ -6,7 +6,7 @@ import os
 import logging
 from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict
-from typing import List
+from typing import List, Optional, Dict, Any
 import uuid
 from datetime import datetime, timezone
 
@@ -33,6 +33,16 @@ class StatusCheck(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     client_name: str
     timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+class ContentUpdate(BaseModel):
+    content_key: str  # e.g., "hero.title", "about.description"
+    content_value: str
+
+class ContentResponse(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    content_key: str
+    content_value: str
+    updated_at: str
 
 class StatusCheckCreate(BaseModel):
     client_name: str

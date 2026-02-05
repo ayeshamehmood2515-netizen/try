@@ -1,127 +1,127 @@
 // Mock data for AMStudios Portfolio
 
 export const heroData = {
-  title: "AMStudios",
-  tagline: "Creating Premium Edits in Every Niche",
-  subtitle: "Transform Your Vision Into Cinematic Reality",
-  ctaText: "View My Work",
-  secondaryCtaText: "Hire Me on Upwork"
+  title: "Ayesha Mehmood",
+  tagline: "Premium Reels & Video Editor",
+  subtitle: "Turning Raw Footage Into Viral Content That Captivates Millions",
+  ctaText: "Explore My Reels",
+  secondaryCtaText: "Let's Collaborate"
 };
 
 export const aboutData = {
-  name: "AMStudios",
-  title: "Premium Video Editor & Creative Storyteller",
-  description: "With years of experience crafting compelling visual narratives, I've helped brands, creators, and businesses elevate their content across every niche imaginable. From high-energy commercial spots to intimate documentaries, my editing brings stories to life with precision and artistry.",
+  name: "Ayesha Mehmood",
+  title: "Social Media Content Specialist & Video Editor",
+  description: "Specializing in viral reels, engaging podcasts, and YouTube content that converts. I've helped creators and brands grow their audience through strategic editing that captures attention in the first 3 seconds and keeps viewers hooked till the end.",
   journey: [
     {
-      year: "2018",
+      year: "2019",
       title: "The Beginning",
-      description: "Started my journey in video editing, learning the fundamentals and developing my unique style."
+      description: "Started creating content on social media, discovering my passion for short-form video editing."
     },
     {
-      year: "2020",
-      title: "Going Professional",
-      description: "Transitioned to full-time freelancing on Upwork, working with clients globally across diverse industries."
+      year: "2021",
+      title: "Going Viral",
+      description: "My edited reels started gaining millions of views, attracting attention from major creators and brands."
     },
     {
       year: "2022",
-      title: "Expanding Horizons",
-      description: "Mastered advanced techniques in color grading, motion graphics, and cinematic storytelling."
+      title: "Podcast Mastery",
+      description: "Expanded into podcast editing, helping creators launch successful shows with premium audio and video."
     },
     {
       year: "2024",
-      title: "AMStudios Born",
-      description: "Established AMStudios as a premium editing brand, delivering exceptional results for top-tier clients."
+      title: "Premium Creator",
+      description: "Now working with top-tier influencers and brands, specializing in content that converts and captivates."
     }
   ],
   stats: [
-    { number: "500+", label: "Projects Completed" },
-    { number: "200+", label: "Happy Clients" },
-    { number: "15+", label: "Niches Mastered" },
-    { number: "98%", label: "Client Satisfaction" }
+    { number: "1000+", label: "Reels Created" },
+    { number: "50M+", label: "Views Generated" },
+    { number: "150+", label: "Podcast Episodes" },
+    { number: "95%", label: "Client Retention" }
   ]
 };
 
 export const portfolioProjects = [
   {
     id: 1,
-    title: "Tech Product Launch",
-    category: "Commercial",
-    description: "High-energy product reveal with dynamic motion graphics and sleek transitions",
-    thumbnail: "https://images.unsplash.com/photo-1617195737496-bc30194e3a19",
-    videoUrl: "#", // Placeholder for actual video
-    tags: ["Commercial", "Motion Graphics", "Tech"],
-    bgColor: "mid-purple"
+    title: "Viral Fashion Reel",
+    category: "Instagram Reel",
+    description: "3.2M views • Trend-jacking reel with seamless transitions and on-beat cuts",
+    thumbnail: "https://images.unsplash.com/photo-1483985988355-763728e1935b",
+    videoUrl: "#",
+    tags: ["Instagram", "Fashion", "Viral"],
+    views: "3.2M"
   },
   {
     id: 2,
-    title: "Music Video - Artist Spotlight",
-    category: "Music Video",
-    description: "Cinematic storytelling with color grading and rhythm-synced editing",
-    thumbnail: "https://images.unsplash.com/photo-1608126199278-50a5f584dbdd",
+    title: "Tech Product Review",
+    category: "YouTube",
+    description: "850K views • Fast-paced review with dynamic B-roll and motion graphics",
+    thumbnail: "https://images.unsplash.com/photo-1550009158-9ebf69173e03",
     videoUrl: "#",
-    tags: ["Music Video", "Color Grading", "Cinematic"],
-    bgColor: "light-pink"
+    tags: ["YouTube", "Tech", "Review"],
+    views: "850K"
   },
   {
     id: 3,
-    title: "Corporate Brand Story",
-    category: "Corporate",
-    description: "Professional narrative showcasing company culture and values",
-    thumbnail: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d",
+    title: "Business Podcast Episode",
+    category: "Podcast",
+    description: "Full episode edit with multi-cam switching, captions, and audiograms",
+    thumbnail: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc",
     videoUrl: "#",
-    tags: ["Corporate", "Brand Story", "Professional"],
-    bgColor: "mid-blue"
+    tags: ["Podcast", "Business", "Multi-Cam"],
+    views: "125K"
   },
   {
     id: 4,
-    title: "YouTube Content Series",
-    category: "YouTube",
-    description: "Engaging edits with dynamic pacing and retention-focused storytelling",
-    thumbnail: "https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7",
+    title: "Fitness Transformation",
+    category: "Instagram Reel",
+    description: "2.8M views • Motivational reel with before/after split screens and voiceover",
+    thumbnail: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b",
     videoUrl: "#",
-    tags: ["YouTube", "Content Creation", "Engaging"],
-    bgColor: "light-yellow"
+    tags: ["Fitness", "Motivation", "Reel"],
+    views: "2.8M"
   },
   {
     id: 5,
-    title: "Fashion Campaign",
-    category: "Fashion",
-    description: "Stylish cuts with elegant transitions and mood-driven color palette",
-    thumbnail: "https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg",
+    title: "Comedy Podcast Highlight",
+    category: "Podcast",
+    description: "Viral clip with animated captions and perfectly timed cuts for maximum humor",
+    thumbnail: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618",
     videoUrl: "#",
-    tags: ["Fashion", "Style", "Elegant"],
-    bgColor: "mid-pink"
+    tags: ["Comedy", "Podcast", "Viral Clip"],
+    views: "1.5M"
   },
   {
     id: 6,
-    title: "Documentary Feature",
-    category: "Documentary",
-    description: "Compelling narrative editing with emotional depth and authentic storytelling",
-    thumbnail: "https://images.unsplash.com/photo-1608126199278-50a5f584dbdd",
+    title: "YouTube Vlog Series",
+    category: "YouTube",
+    description: "Travel vlog with cinematic color grade and engaging storytelling flow",
+    thumbnail: "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
     videoUrl: "#",
-    tags: ["Documentary", "Storytelling", "Authentic"],
-    bgColor: "grey"
+    tags: ["Vlog", "Travel", "Cinematic"],
+    views: "420K"
   },
   {
     id: 7,
-    title: "Real Estate Showcase",
-    category: "Real Estate",
-    description: "Smooth cinematic tours with premium feel and professional polish",
-    thumbnail: "https://images.unsplash.com/photo-1617195737496-bc30194e3a19",
+    title: "Recipe Tutorial Reel",
+    category: "Instagram Reel",
+    description: "1.9M views • Quick recipe with overhead shots and satisfying food prep cuts",
+    thumbnail: "https://images.unsplash.com/photo-1556910103-1c02745aae4d",
     videoUrl: "#",
-    tags: ["Real Estate", "Cinematic", "Luxury"],
-    bgColor: "mid-orange"
+    tags: ["Food", "Tutorial", "Recipe"],
+    views: "1.9M"
   },
   {
     id: 8,
-    title: "Sports Highlight Reel",
-    category: "Sports",
-    description: "High-octane editing with impactful sound design and dynamic transitions",
-    thumbnail: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d",
+    title: "True Crime Podcast",
+    category: "Podcast",
+    description: "Dramatic storytelling with suspenseful music, b-roll footage, and captions",
+    thumbnail: "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
     videoUrl: "#",
-    tags: ["Sports", "Action", "Dynamic"],
-    bgColor: "dark-green"
+    tags: ["True Crime", "Storytelling", "Dramatic"],
+    views: "380K"
   }
 ];
 
@@ -175,51 +175,51 @@ export const testimonials = [
 
 export const services = [
   {
-    name: "Commercial Editing",
-    description: "High-impact commercial videos that drive conversions and brand awareness",
-    icon: "video"
+    name: "Instagram Reels",
+    description: "Viral-ready reels with trending sounds, seamless transitions, and hook-driven editing",
+    icon: "instagram"
   },
   {
-    name: "Music Videos",
-    description: "Cinematic storytelling synchronized perfectly with your music",
-    icon: "music"
-  },
-  {
-    name: "YouTube Content",
-    description: "Retention-focused edits that keep viewers engaged from start to finish",
+    name: "YouTube Videos",
+    description: "Long-form content with retention editing, engaging pacing, and optimized storytelling",
     icon: "youtube"
   },
   {
-    name: "Corporate Videos",
-    description: "Professional narratives for brand stories, testimonials, and culture videos",
-    icon: "briefcase"
+    name: "Podcast Editing",
+    description: "Full episode production with multi-cam, audio enhancement, captions, and audiograms",
+    icon: "mic"
   },
   {
-    name: "Social Media Content",
-    description: "Scroll-stopping short-form content optimized for every platform",
+    name: "TikTok Content",
+    description: "Fast-paced, algorithm-friendly edits that stop the scroll and drive engagement",
+    icon: "video"
+  },
+  {
+    name: "YouTube Shorts",
+    description: "Snackable vertical videos optimized for maximum views and subscriber growth",
     icon: "smartphone"
   },
   {
-    name: "Documentary Editing",
-    description: "Compelling long-form narratives with emotional depth and authenticity",
+    name: "Video Podcasts",
+    description: "Dynamic video podcasts with b-roll, lower thirds, and professional polish",
     icon: "film"
   },
   {
-    name: "Color Grading",
-    description: "Professional color correction and grading for cinematic look",
-    icon: "palette"
+    name: "Audiograms",
+    description: "Eye-catching animated waveforms for podcast promotion across all platforms",
+    icon: "music"
   },
   {
-    name: "Motion Graphics",
-    description: "Dynamic animations and graphics that enhance your story",
-    icon: "zap"
+    name: "Caption & Subtitles",
+    description: "Animated captions that boost retention and make content accessible worldwide",
+    icon: "type"
   }
 ];
 
 export const contactData = {
   upworkUrl: "https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6",
-  email: "contact@amstudios.com", // Placeholder
-  ctaTitle: "Ready to Elevate Your Content?",
-  ctaDescription: "Let's create something extraordinary together. Whether it's a commercial, music video, or documentary, I'm here to bring your vision to life with premium editing.",
-  availability: "Available for new projects"
+  email: "ayesha@example.com", // Placeholder
+  ctaTitle: "Ready to Go Viral?",
+  ctaDescription: "Let's create content that doesn't just get views—it gets results. Whether you need viral reels, engaging podcasts, or YouTube videos that convert, I'm here to make it happen.",
+  availability: "Taking New Clients"
 };

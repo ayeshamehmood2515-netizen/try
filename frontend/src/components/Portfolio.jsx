@@ -36,7 +36,7 @@ const Portfolio = () => {
             <div className={`px-2 py-1 rounded-full text-xs font-bold ${
               activeView === 'reels' ? 'bg-white/20' : 'bg-white/10'
             }`}>
-              8
+              10
             </div>
           </button>
 

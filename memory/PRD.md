@@ -72,18 +72,18 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 - Hover glow effects on stat cards
 
 **5. Services Section** (`/app/frontend/src/components/Services.jsx`)
+- Modern bento-box layout with varying card sizes
 - 8 service offerings with icons:
-  - Commercial Editing
-  - Music Videos
-  - YouTube Content
-  - Corporate Videos
-  - Social Media Content
-  - Documentary Editing
-  - Color Grading
-  - Motion Graphics
+  - Instagram Reels (POPULAR badge, large card)
+  - YouTube Videos
+  - Podcast Editing (large card)
+  - TikTok Content
+  - YouTube Shorts
+  - Video Podcasts
+  - Audiograms
+  - Captions
+- "Schedule a Call" CTA at bottom
 - Grid layout with premium card design
-- Icon badges with purple accents
-- Staggered animations
 
 **6. Testimonials Section** (`/app/frontend/src/components/Testimonials.jsx`)
 - 5 authentic client testimonials:

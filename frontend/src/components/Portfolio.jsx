@@ -7,9 +7,15 @@ const Portfolio = () => {
   
   const categories = ['All', 'Commercial', 'Music Video', 'Corporate', 'YouTube', 'Fashion', 'Documentary'];
   
-  const filteredProjects = filter === 'All' 
-    ? portfolioProjects 
-    : portfolioProjects.filter(project => project.category === filter);
+  let filteredProjects = portfolioProjects;
+  if (filter !== 'All') {
+    filteredProjects = [];
+    for (let i = 0; i < portfolioProjects.length; i++) {
+      if (portfolioProjects[i].category === filter) {
+        filteredProjects.push(portfolioProjects[i]);
+      }
+    }
+  }
 
   return (
     <section id="portfolio" className="py-24 bg-[#0f0715]">
@@ -25,19 +31,13 @@ const Portfolio = () => {
 
           {/* Filter buttons */}
           <div className="flex flex-wrap justify-center gap-3">
-            {categories.map((category) => (
-              <button
-                key={category}
-                onClick={() => setFilter(category)}
-                className={`service-button transition-all duration-300 ${
-                  filter === category 
-                    ? 'bg-[#d987ff] border-[#d987ff]' 
-                    : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'
-                }`}
-              >
-                {category}
-              </button>
-            ))}
+            <button onClick={() => setFilter('All')} className={`service-button transition-all duration-300 ${filter === 'All' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>All</button>
+            <button onClick={() => setFilter('Commercial')} className={`service-button transition-all duration-300 ${filter === 'Commercial' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>Commercial</button>
+            <button onClick={() => setFilter('Music Video')} className={`service-button transition-all duration-300 ${filter === 'Music Video' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>Music Video</button>
+            <button onClick={() => setFilter('Corporate')} className={`service-button transition-all duration-300 ${filter === 'Corporate' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>Corporate</button>
+            <button onClick={() => setFilter('YouTube')} className={`service-button transition-all duration-300 ${filter === 'YouTube' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>YouTube</button>
+            <button onClick={() => setFilter('Fashion')} className={`service-button transition-all duration-300 ${filter === 'Fashion' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>Fashion</button>
+            <button onClick={() => setFilter('Documentary')} className={`service-button transition-all duration-300 ${filter === 'Documentary' ? 'bg-[#d987ff] border-[#d987ff]' : 'bg-transparent border-[#717171] text-[#aaa] hover:border-[#d987ff] hover:text-white'}`}>Documentary</button>
           </div>
         </div>
 

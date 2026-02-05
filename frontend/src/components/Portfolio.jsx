@@ -46,11 +46,9 @@ const Portfolio = () => {
                 <h3 className="text-3xl font-bold text-white mb-2">{portfolioProjects[0].title}</h3>
                 <p className="text-gray-300 mb-4">{portfolioProjects[0].description}</p>
                 <div className="flex items-center gap-3">
-                  {portfolioProjects[0].tags.map((tag, idx) => (
-                    <span key={idx} className="text-xs text-gray-400 px-3 py-1 border border-white/20 rounded-full">
-                      {tag}
-                    </span>
-                  ))}
+                  <span className="text-xs text-gray-400 px-3 py-1 border border-white/20 rounded-full">{portfolioProjects[0].tags[0]}</span>
+                  <span className="text-xs text-gray-400 px-3 py-1 border border-white/20 rounded-full">{portfolioProjects[0].tags[1]}</span>
+                  <span className="text-xs text-gray-400 px-3 py-1 border border-white/20 rounded-full">{portfolioProjects[0].tags[2]}</span>
                 </div>
               </div>
             </div>
@@ -95,42 +93,133 @@ const Portfolio = () => {
             </div>
           </div>
 
-          {/* Small projects grid */}
-          {portfolioProjects.slice(2, 6).map((project, idx) => (
-            <div 
-              key={project.id}
-              className="col-span-6 md:col-span-3 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer h-[300px]"
-            >
-              <img 
-                src={project.thumbnail} 
-                alt={project.title}
-                className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
-              
-              <div className="absolute inset-0 p-4 flex flex-col justify-between">
-                <div className="flex items-start justify-between">
-                  <span className="px-2 py-1 bg-purple-500/80 text-white text-xs font-semibold rounded-full">
-                    {project.category}
-                  </span>
-                  <div className="flex items-center gap-1 px-2 py-1 bg-black/50 backdrop-blur-sm rounded-full">
-                    <Eye className="w-3 h-3 text-white" />
-                    <span className="text-white font-bold text-xs">{project.views}</span>
-                  </div>
-                </div>
-
-                <div>
-                  <h3 className="text-sm font-bold text-white mb-1">{project.title}</h3>
+          {/* Small project 1 */}
+          <div className="col-span-6 md:col-span-3 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer h-[300px]">
+            <img 
+              src={portfolioProjects[2].thumbnail} 
+              alt={portfolioProjects[2].title}
+              className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            
+            <div className="absolute inset-0 p-4 flex flex-col justify-between">
+              <div className="flex items-start justify-between">
+                <span className="px-2 py-1 bg-purple-500/80 text-white text-xs font-semibold rounded-full">
+                  {portfolioProjects[2].category}
+                </span>
+                <div className="flex items-center gap-1 px-2 py-1 bg-black/50 backdrop-blur-sm rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[2].views}</span>
                 </div>
               </div>
 
-              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center">
-                  <Play className="w-5 h-5 text-black fill-black ml-0.5" />
-                </div>
+              <div>
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[2].title}</h3>
               </div>
             </div>
-          ))}
+
+            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center">
+                <Play className="w-5 h-5 text-black fill-black ml-0.5" />
+              </div>
+            </div>
+          </div>
+
+          {/* Small project 2 */}
+          <div className="col-span-6 md:col-span-3 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer h-[300px]">
+            <img 
+              src={portfolioProjects[3].thumbnail} 
+              alt={portfolioProjects[3].title}
+              className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            
+            <div className="absolute inset-0 p-4 flex flex-col justify-between">
+              <div className="flex items-start justify-between">
+                <span className="px-2 py-1 bg-purple-500/80 text-white text-xs font-semibold rounded-full">
+                  {portfolioProjects[3].category}
+                </span>
+                <div className="flex items-center gap-1 px-2 py-1 bg-black/50 backdrop-blur-sm rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[3].views}</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[3].title}</h3>
+              </div>
+            </div>
+
+            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center">
+                <Play className="w-5 h-5 text-black fill-black ml-0.5" />
+              </div>
+            </div>
+          </div>
+
+          {/* Small project 3 */}
+          <div className="col-span-6 md:col-span-3 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer h-[300px]">
+            <img 
+              src={portfolioProjects[4].thumbnail} 
+              alt={portfolioProjects[4].title}
+              className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            
+            <div className="absolute inset-0 p-4 flex flex-col justify-between">
+              <div className="flex items-start justify-between">
+                <span className="px-2 py-1 bg-purple-500/80 text-white text-xs font-semibold rounded-full">
+                  {portfolioProjects[4].category}
+                </span>
+                <div className="flex items-center gap-1 px-2 py-1 bg-black/50 backdrop-blur-sm rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[4].views}</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[4].title}</h3>
+              </div>
+            </div>
+
+            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center">
+                <Play className="w-5 h-5 text-black fill-black ml-0.5" />
+              </div>
+            </div>
+          </div>
+
+          {/* Small project 4 */}
+          <div className="col-span-6 md:col-span-3 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer h-[300px]">
+            <img 
+              src={portfolioProjects[5].thumbnail} 
+              alt={portfolioProjects[5].title}
+              className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            
+            <div className="absolute inset-0 p-4 flex flex-col justify-between">
+              <div className="flex items-start justify-between">
+                <span className="px-2 py-1 bg-purple-500/80 text-white text-xs font-semibold rounded-full">
+                  {portfolioProjects[5].category}
+                </span>
+                <div className="flex items-center gap-1 px-2 py-1 bg-black/50 backdrop-blur-sm rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[5].views}</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[5].title}</h3>
+              </div>
+            </div>
+
+            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center">
+                <Play className="w-5 h-5 text-black fill-black ml-0.5" />
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* View more */}

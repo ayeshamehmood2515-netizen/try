@@ -8,17 +8,17 @@ const Contact = () => {
   };
 
   return (
-    <section className="py-24 bg-[#0f0715] relative overflow-hidden">
+    <section className="py-24 bg-[#0f0715] relative overflow-hidden scroll-animate">
       {/* Background decoration */}
-      <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-0 left-0 w-96 h-96 bg-[#d987ff] rounded-full mix-blend-screen filter blur-[150px]"></div>
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[150px]"></div>
+      <div className="absolute inset-0 opacity-20 parallax" data-speed="0.2">
+        <div className="absolute top-0 left-0 w-96 h-96 bg-[#d987ff] rounded-full mix-blend-screen filter blur-[150px] animate-glow"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[150px] animate-glow" style={{ animationDelay: '1.5s' }}></div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto">
           {/* Main CTA card */}
-          <div className="relative group">
+          <div className="relative group scroll-animate-scale">
             <div className="p-12 md:p-16 rounded-2xl bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border-2 border-[#d987ff]/30 text-center">
               {/* Status badge */}
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d987ff]/20 border border-[#d987ff]/50 mb-8">

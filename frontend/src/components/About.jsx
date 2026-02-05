@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { TrendingUp, Users, Award, Target, Sparkles, Zap, Heart } from 'lucide-react';
-import EditableText from './EditableText';
 
 const About = () => {
   const [activeYear, setActiveYear] = useState(2025);
@@ -50,26 +49,10 @@ const About = () => {
               <span className="text-sm font-semibold text-purple-400 uppercase tracking-wider">About Me</span>
             </div>
             <h2 className="text-5xl md:text-6xl font-bold text-white mb-6">
-              <EditableText 
-                contentKey="about.headingStart" 
-                defaultValue="Turning Ideas Into"
-                as="span"
-              />
-              {' '}
-              <EditableText 
-                contentKey="about.headingHighlight" 
-                defaultValue="Viral Moments"
-                as="span"
-                className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400"
-              />
+              Turning Ideas Into <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">Viral Moments</span>
             </h2>
             <p className="text-xl text-gray-400 leading-relaxed max-w-3xl mx-auto">
-              <EditableText 
-                contentKey="about.description" 
-                defaultValue="I'm Ayesha Mehmood—a content creator and video editor who specializes in making content that stops the scroll and keeps people watching."
-                as="span"
-                multiline
-              />
+              I'm Ayesha Mehmood—a content creator and video editor who specializes in making content that stops the scroll and keeps people watching.
             </p>
           </div>
 

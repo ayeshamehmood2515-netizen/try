@@ -8,8 +8,12 @@ import Services from "@/components/Services";
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import { useScrollAnimation, useParallax } from "@/hooks/useScrollAnimation";
 
 function App() {
+  useScrollAnimation();
+  useParallax();
+
   return (
     <div className="App">
       <Hero />

@@ -14,22 +14,22 @@ const About = () => {
     },
     {
       year: 2023,
-      title: "First Viral Hit",
-      description: "A fashion reel hit 5M views overnight. Brands started calling. The game changed.",
+      title: "Started Upwork",
+      description: "Launched my freelancing career on Upwork and quickly earned the Rising Talent badge, marking my entry into the professional editing space.",
       icon: Zap,
       color: "from-purple-400 to-pink-400"
     },
     {
       year: 2024,
-      title: "Podcast Revolution",
-      description: "Expanded into long-form. Helped launch 50+ successful podcast shows with premium editing.",
+      title: "Top Rated",
+      description: "Achieved the prestigious Upwork Top Rated badge, placing me among the top 10% of freelancers on the platform through consistent quality and client satisfaction.",
       icon: Heart,
       color: "from-blue-400 to-cyan-400"
     },
     {
       year: 2025,
-      title: "Content Strategist",
-      description: "Now partnering with top creators and brands to create content that doesn't just go viral—it converts.",
+      title: "Top Rated Plus",
+      description: "Earned Upwork's Top Rated Plus status—an elite distinction reserved for the top 3% of freelancers, reflecting exceptional expertise and outstanding client results.",
       icon: Target,
       color: "from-green-400 to-emerald-400"
     }

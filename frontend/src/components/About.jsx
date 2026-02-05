@@ -1,124 +1,182 @@
-import React from 'react';
-import { aboutData } from '../data/mockData';
-import { TrendingUp, Users, Award, Target } from 'lucide-react';
+import React, { useState } from 'react';
+import { TrendingUp, Users, Award, Target, Sparkles, Zap, Heart } from 'lucide-react';
 
 const About = () => {
-  const iconMap = {
-    0: TrendingUp,
-    1: Users,
-    2: Award,
-    3: Target
-  };
+  const [activeYear, setActiveYear] = useState(2024);
+
+  const journeySteps = [
+    {
+      year: 2019,
+      title: "The Spark",
+      description: "Started experimenting with short-form content, falling in love with the rhythm of 15-second storytelling.",
+      icon: Sparkles,
+      color: "from-yellow-400 to-orange-400"
+    },
+    {
+      year: 2021,
+      title: "First Viral Hit",
+      description: "A fashion reel hit 5M views overnight. Brands started calling. The game changed.",
+      icon: Zap,
+      color: "from-purple-400 to-pink-400"
+    },
+    {
+      year: 2022,
+      title: "Podcast Revolution",
+      description: "Expanded into long-form. Helped launch 50+ successful podcast shows with premium editing.",
+      icon: Heart,
+      color: "from-blue-400 to-cyan-400"
+    },
+    {
+      year: 2024,
+      title: "Content Strategist",
+      description: "Now partnering with top creators and brands to create content that doesn't just go viral—it converts.",
+      icon: Target,
+      color: "from-green-400 to-emerald-400"
+    }
+  ];
 
   return (
-    <section className="py-24 bg-[#151515] relative overflow-hidden">
-      {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-1/2 h-1/2 bg-[#d987ff]/5 rounded-full filter blur-[150px]"></div>
-      
-      <div className="container mx-auto px-4 relative z-10">
-        {/* Section header */}
-        <div className="text-center mb-16">
-          <h2 className="section-heading text-white mb-4">
-            About AMStudios
-          </h2>
-          <p className="body-large text-[#aaa] max-w-3xl mx-auto">
-            {aboutData.description}
-          </p>
-        </div>
+    <section className="py-32 relative overflow-hidden">
+      {/* Background elements */}
+      <div className="absolute top-1/4 right-0 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 left-0 w-96 h-96 bg-pink-500/10 rounded-full blur-3xl" />
 
-        {/* Stats grid */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
-          <div className="relative group">
-            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
-              <TrendingUp className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">500+</div>
-              <div className="text-[#aaa] text-sm uppercase tracking-wider">Projects Completed</div>
+      <div className="container mx-auto px-6">
+        <div className="max-w-6xl mx-auto">
+          {/* Header */}
+          <div className="text-center mb-20">
+            <div className="inline-block mb-6">
+              <span className="text-sm font-semibold text-purple-400 uppercase tracking-wider">About Me</span>
             </div>
-            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+            <h2 className="text-5xl md:text-6xl font-bold text-white mb-6">
+              Turning Ideas Into <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">Viral Moments</span>
+            </h2>
+            <p className="text-xl text-gray-400 leading-relaxed max-w-3xl mx-auto">
+              I'm Ayesha Mehmood—a content creator and video editor who specializes in making content that stops the scroll and keeps people watching.
+            </p>
           </div>
-          
-          <div className="relative group">
-            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
-              <Users className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">200+</div>
-              <div className="text-[#aaa] text-sm uppercase tracking-wider">Happy Clients</div>
-            </div>
-            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
-          </div>
-          
-          <div className="relative group">
-            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
-              <Award className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">15+</div>
-              <div className="text-[#aaa] text-sm uppercase tracking-wider">Niches Mastered</div>
-            </div>
-            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
-          </div>
-          
-          <div className="relative group">
-            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
-              <Target className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">98%</div>
-              <div className="text-[#aaa] text-sm uppercase tracking-wider">Client Satisfaction</div>
-            </div>
-            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
-          </div>
-        </div>
 
-        {/* Journey timeline */}
-        <div className="max-w-4xl mx-auto">
-          <h3 className="text-3xl font-semibold text-white text-center mb-12 scroll-animate-scale drop-shadow-lg">
-            My Journey
-          </h3>
-          <div className="space-y-8">
-            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300 scroll-animate-left">
-              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
-              <div className="pb-8">
-                <div className="flex items-center gap-4 mb-2">
-                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2018</span>
-                  <h4 className="!font-semibold !text-xl text-white">The Beginning</h4>
+          {/* Stats Grid - Interactive Cards */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
+            <div className="group relative">
+              <div className="p-6 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/20">
+                <div className="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <TrendingUp className="w-6 h-6 text-purple-400" />
                 </div>
-                <p className="body-medium text-[#aaa]">Started my journey in video editing, learning the fundamentals and developing my unique style.</p>
+                <div className="text-4xl font-bold text-white mb-2">1000+</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wide">Viral Reels</div>
               </div>
             </div>
-            
-            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
-              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
-              <div className="pb-8">
-                <div className="flex items-center gap-4 mb-2">
-                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2020</span>
-                  <h4 className="text-xl font-semibold text-white">Going Professional</h4>
+
+            <div className="group relative">
+              <div className="p-6 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-pink-500/50 transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl hover:shadow-pink-500/20">
+                <div className="w-12 h-12 rounded-xl bg-pink-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Users className="w-6 h-6 text-pink-400" />
                 </div>
-                <p className="body-medium text-[#aaa]">Transitioned to full-time freelancing on Upwork, working with clients globally across diverse industries.</p>
+                <div className="text-4xl font-bold text-white mb-2">50M+</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wide">Total Views</div>
               </div>
             </div>
-            
-            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
-              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
-              <div className="pb-8">
-                <div className="flex items-center gap-4 mb-2">
-                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2022</span>
-                  <h4 className="text-xl font-semibold text-white">Expanding Horizons</h4>
+
+            <div className="group relative">
+              <div className="p-6 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-blue-500/50 transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20">
+                <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Award className="w-6 h-6 text-blue-400" />
                 </div>
-                <p className="body-medium text-[#aaa]">Mastered advanced techniques in color grading, motion graphics, and cinematic storytelling.</p>
+                <div className="text-4xl font-bold text-white mb-2">150+</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wide">Podcasts</div>
               </div>
             </div>
-            
-            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
-              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
-              <div className="pb-8">
-                <div className="flex items-center gap-4 mb-2">
-                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2024</span>
-                  <h4 className="text-xl font-semibold text-white">AMStudios Born</h4>
+
+            <div className="group relative">
+              <div className="p-6 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-green-500/50 transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl hover:shadow-green-500/20">
+                <div className="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Target className="w-6 h-6 text-green-400" />
                 </div>
-                <p className="body-medium text-[#aaa]">Established AMStudios as a premium editing brand, delivering exceptional results for top-tier clients.</p>
+                <div className="text-4xl font-bold text-white mb-2">95%</div>
+                <div className="text-sm text-gray-400 uppercase tracking-wide">Retention</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Journey Timeline - Interactive */}
+          <div className="mb-20">
+            <h3 className="text-3xl font-bold text-white text-center mb-12">The Journey</h3>
+            
+            {/* Year selector */}
+            <div className="flex justify-center gap-4 mb-12 flex-wrap">
+              {journeySteps.map((step) => (
+                <button
+                  key={step.year}
+                  onClick={() => setActiveYear(step.year)}
+                  className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
+                    activeYear === step.year
+                      ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white shadow-lg shadow-purple-500/50 scale-110'
+                      : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white border border-white/10'
+                  }`}
+                >
+                  {step.year}
+                </button>
+              ))}
+            </div>
+
+            {/* Active year content */}
+            {journeySteps.map((step) => (
+              activeYear === step.year && (
+                <div key={step.year} className="animate-fade-in">
+                  <div className="max-w-4xl mx-auto">
+                    <div className="relative p-10 rounded-3xl bg-gradient-to-br from-purple-900/30 to-pink-900/30 border border-white/10 backdrop-blur-sm overflow-hidden">
+                      {/* Animated gradient background */}
+                      <div className={`absolute inset-0 bg-gradient-to-r ${step.color} opacity-5`} />
+                      
+                      <div className="relative z-10 flex flex-col md:flex-row items-center gap-8">
+                        {/* Icon */}
+                        <div className={`w-24 h-24 rounded-2xl bg-gradient-to-br ${step.color} flex items-center justify-center flex-shrink-0 shadow-2xl`}>
+                          {React.createElement(step.icon, { className: "w-12 h-12 text-white" })}
+                        </div>
+
+                        {/* Content */}
+                        <div className="flex-1 text-center md:text-left">
+                          <div className="text-5xl font-bold text-white mb-3">{step.year}</div>
+                          <h4 className="text-2xl font-bold text-white mb-4">{step.title}</h4>
+                          <p className="text-lg text-gray-300 leading-relaxed">{step.description}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )
+            ))}
+          </div>
+
+          {/* Skills/Specialties */}
+          <div>
+            <h3 className="text-3xl font-bold text-white text-center mb-12">What Makes My Edits Different</h3>
+            
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="group p-8 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-300 hover:scale-105">
+                <div className="text-6xl mb-4">🎯</div>
+                <h4 className="text-xl font-bold text-white mb-3">Hook-Driven</h4>
+                <p className="text-gray-400">Every video grabs attention in the first 3 seconds. No second chances online.</p>
+              </div>
+
+              <div className="group p-8 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-pink-500/50 transition-all duration-300 hover:scale-105">
+                <div className="text-6xl mb-4">⚡</div>
+                <h4 className="text-xl font-bold text-white mb-3">Retention Focused</h4>
+                <p className="text-gray-400">Strategic pacing that keeps viewers watching until the very last frame.</p>
+              </div>
+
+              <div className="group p-8 rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-blue-500/50 transition-all duration-300 hover:scale-105">
+                <div className="text-6xl mb-4">🎨</div>
+                <h4 className="text-xl font-bold text-white mb-3">Brand-Aligned</h4>
+                <p className="text-gray-400">Every edit reflects your unique voice and connects with your audience.</p>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>);
-
+    </section>
+  );
 };
 
 export default About;

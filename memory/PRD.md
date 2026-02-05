@@ -52,20 +52,12 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 - Ready for actual video URL integration
 
 **3. Portfolio Grid** (`/app/frontend/src/components/Portfolio.jsx`)
-- 8 featured video projects across diverse niches:
-  - Tech Product Launch (Commercial)
-  - Music Video - Artist Spotlight
-  - Corporate Brand Story
-  - YouTube Content Series
-  - Fashion Campaign
-  - Documentary Feature
-  - Real Estate Showcase
-  - Sports Highlight Reel
-- Category filter buttons (All, Commercial, Music Video, Corporate, YouTube, Fashion, Documentary)
-- Hover effects with scale animations
-- Project cards with thumbnails, titles, descriptions, and category tags
+- Dynamic toggle between **Instagram Reels** (8 items) and **YouTube Videos** (6 items)
+- View counts displayed on cards
+- Hover effects with scale animations and play button overlay
+- Vertical 9:16 aspect ratio for Reels, landscape 16:9 for YouTube
+- Project cards with thumbnails, titles, descriptions, and tags
 - Purple accent borders on hover
-- Staggered fade-in animations
 
 **4. About Section** (`/app/frontend/src/components/About.jsx`)
 - Professional description and value proposition

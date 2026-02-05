@@ -1,11 +1,11 @@
-# AMStudios - Premium Video Editing Portfolio Landing Page
+# Ayesha Mehmood - Premium Video Editing Portfolio Landing Page
 
 ## Original Problem Statement
-Build a premium landing page for a video editing portfolio with a modern, premium, and expensive theme. The page should grab clients' attention instantly with hooks, display work, testimonials, about section, Upwork profile integration, and overall career journey showcase.
+Build a premium portfolio landing page for Ayesha Mehmood, a video editor specializing in social media reel creation, podcast editing, and YouTube video editing. The site should feature a modern "bento box" layout, sophisticated animations, better visual hierarchy, and a clean, spacious feel.
 
-**Client:** AMStudios  
+**Client:** Ayesha Mehmood  
 **Upwork Profile:** https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6  
-**Logo:** Purple/Pink gradient design  
+**Branding:** Name-based (not logo), gradient typography  
 **Theme:** Dark premium with purple/pink accents
 
 ## Architecture & Technology Stack

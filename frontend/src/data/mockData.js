@@ -122,6 +122,26 @@ export const portfolioProjects = [
     videoUrl: "#",
     tags: ["True Crime", "Storytelling", "Dramatic"],
     views: "380K"
+  },
+  {
+    id: 9,
+    title: "Lifestyle Vlog Edit",
+    category: "Instagram Reel",
+    description: "2.1M views • Day-in-my-life aesthetic with smooth transitions and color grade",
+    thumbnail: "https://images.unsplash.com/photo-1611162617474-5b21e879e113",
+    videoUrl: "#",
+    tags: ["Lifestyle", "Aesthetic", "Vlog"],
+    views: "2.1M"
+  },
+  {
+    id: 10,
+    title: "Product Showcase Reel",
+    category: "Instagram Reel",
+    description: "1.7M views • E-commerce product video with dynamic angles and text overlays",
+    thumbnail: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+    videoUrl: "#",
+    tags: ["Product", "E-commerce", "Marketing"],
+    views: "1.7M"
   }
 ];
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, ExternalLink, Mail } from 'lucide-react';
 import { contactData } from '../data/mockData';
+import EditableText from './EditableText';
 
 const Contact = () => {
   const handleUpworkClick = () => {
@@ -23,19 +24,31 @@ const Contact = () => {
               {/* Status badge */}
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#d987ff]/20 border border-[#d987ff]/50 mb-8">
                 <div className="w-2 h-2 rounded-full bg-[#d987ff] animate-pulse"></div>
-                <span className="text-[#ffd1e7] text-sm font-medium uppercase tracking-wider">
-                  {contactData.availability}
-                </span>
+                <EditableText 
+                  contentKey="contact.availability" 
+                  defaultValue="Taking New Clients"
+                  as="span"
+                  className="text-[#ffd1e7] text-sm font-medium uppercase tracking-wider"
+                />
               </div>
 
               {/* Heading */}
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                {contactData.ctaTitle}
+                <EditableText 
+                  contentKey="contact.headline" 
+                  defaultValue="Ready to Go Viral?"
+                  as="span"
+                />
               </h2>
 
               {/* Description */}
               <p className="body-large text-[#aaa] mb-10 max-w-2xl mx-auto">
-                {contactData.ctaDescription}
+                <EditableText 
+                  contentKey="contact.description" 
+                  defaultValue="Let's create content that doesn't just get views—it gets results. Whether you need viral reels, engaging podcasts, or YouTube videos that convert, I'm here to make it happen."
+                  as="span"
+                  multiline
+                />
               </p>
 
               {/* CTA Buttons */}

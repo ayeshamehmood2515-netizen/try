@@ -28,27 +28,41 @@ const About = () => {
 
         {/* Stats grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
-          {aboutData.stats.map((stat, index) => {
-            const Icon = iconMap[index];
-            return (
-              <div 
-                key={index}
-                className="relative group"
-              >
-                <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
-                  <Icon className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                    {stat.number}
-                  </div>
-                  <div className="text-[#aaa] text-sm uppercase tracking-wider">
-                    {stat.label}
-                  </div>
-                </div>
-                {/* Glow effect */}
-                <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
-              </div>
-            );
-          })}
+          <div className="relative group">
+            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
+              <TrendingUp className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">500+</div>
+              <div className="text-[#aaa] text-sm uppercase tracking-wider">Projects Completed</div>
+            </div>
+            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+          </div>
+          
+          <div className="relative group">
+            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
+              <Users className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">200+</div>
+              <div className="text-[#aaa] text-sm uppercase tracking-wider">Happy Clients</div>
+            </div>
+            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+          </div>
+          
+          <div className="relative group">
+            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
+              <Award className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">15+</div>
+              <div className="text-[#aaa] text-sm uppercase tracking-wider">Niches Mastered</div>
+            </div>
+            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+          </div>
+          
+          <div className="relative group">
+            <div className="p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300 text-center h-full">
+              <Target className="w-8 h-8 text-[#d987ff] mx-auto mb-4" />
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">98%</div>
+              <div className="text-[#aaa] text-sm uppercase tracking-wider">Client Satisfaction</div>
+            </div>
+            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+          </div>
         </div>
 
         {/* Journey timeline */}
@@ -57,29 +71,49 @@ const About = () => {
             My Journey
           </h3>
           <div className="space-y-8">
-            {aboutData.journey.map((milestone, index) => (
-              <div 
-                key={index}
-                className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300"
-              >
-                {/* Timeline dot */}
-                <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
-                
-                <div className="pb-8">
-                  <div className="flex items-center gap-4 mb-2">
-                    <span className="service-button bg-[#d987ff] border-[#d987ff]">
-                      {milestone.year}
-                    </span>
-                    <h4 className="text-xl font-semibold text-white">
-                      {milestone.title}
-                    </h4>
-                  </div>
-                  <p className="body-medium text-[#aaa]">
-                    {milestone.description}
-                  </p>
+            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
+              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
+              <div className="pb-8">
+                <div className="flex items-center gap-4 mb-2">
+                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2018</span>
+                  <h4 className="text-xl font-semibold text-white">The Beginning</h4>
                 </div>
+                <p className="body-medium text-[#aaa]">Started my journey in video editing, learning the fundamentals and developing my unique style.</p>
               </div>
-            ))}
+            </div>
+            
+            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
+              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
+              <div className="pb-8">
+                <div className="flex items-center gap-4 mb-2">
+                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2020</span>
+                  <h4 className="text-xl font-semibold text-white">Going Professional</h4>
+                </div>
+                <p className="body-medium text-[#aaa]">Transitioned to full-time freelancing on Upwork, working with clients globally across diverse industries.</p>
+              </div>
+            </div>
+            
+            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
+              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
+              <div className="pb-8">
+                <div className="flex items-center gap-4 mb-2">
+                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2022</span>
+                  <h4 className="text-xl font-semibold text-white">Expanding Horizons</h4>
+                </div>
+                <p className="body-medium text-[#aaa]">Mastered advanced techniques in color grading, motion graphics, and cinematic storytelling.</p>
+              </div>
+            </div>
+            
+            <div className="relative pl-8 md:pl-12 border-l-2 border-[#d987ff]/30 hover:border-[#d987ff] transition-colors duration-300">
+              <div className="absolute left-0 top-0 -translate-x-[9px] w-4 h-4 rounded-full bg-[#d987ff] shadow-lg shadow-[#d987ff]/50"></div>
+              <div className="pb-8">
+                <div className="flex items-center gap-4 mb-2">
+                  <span className="service-button bg-[#d987ff] border-[#d987ff]">2024</span>
+                  <h4 className="text-xl font-semibold text-white">AMStudios Born</h4>
+                </div>
+                <p className="body-medium text-[#aaa]">Established AMStudios as a premium editing brand, delivering exceptional results for top-tier clients.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

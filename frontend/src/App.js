@@ -1,5 +1,7 @@
 import React from "react";
 import "@/App.css";
+import { EditProvider } from "@/context/EditContext";
+import EditModeToggle from "@/components/EditModeToggle";
 import Hero from "@/components/Hero";
 import IntroVideo from "@/components/IntroVideo";
 import Portfolio from "@/components/Portfolio";
@@ -15,16 +17,19 @@ function App() {
   useParallax();
 
   return (
-    <div className="App">
-      <Hero />
-      <IntroVideo />
-      <Portfolio />
-      <About />
-      <Services />
-      <Testimonials />
-      <Contact />
-      <Footer />
-    </div>
+    <EditProvider>
+      <div className="App">
+        <Hero />
+        <IntroVideo />
+        <Portfolio />
+        <About />
+        <Services />
+        <Testimonials />
+        <Contact />
+        <Footer />
+        <EditModeToggle />
+      </div>
+    </EditProvider>
   );
 }
 

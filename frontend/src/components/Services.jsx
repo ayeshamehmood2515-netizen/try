@@ -44,7 +44,7 @@ const Services = () => {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-sm text-gray-300">
                   <Check className="w-4 h-4 text-green-400" />
-                  <span>Trending audio integration</span>
+                  <span>Basic & advanced reels</span>
                 </div>
                 <div className="flex items-center gap-2 text-sm text-gray-300">
                   <Check className="w-4 h-4 text-green-400" />

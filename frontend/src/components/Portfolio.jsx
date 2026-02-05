@@ -279,6 +279,60 @@ const Portfolio = () => {
                 </div>
               </div>
             </div>
+
+            {/* Reel 9 */}
+            <div className="col-span-1 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16]">
+              <img 
+                src={portfolioProjects[8].thumbnail} 
+                alt={portfolioProjects[8].title}
+                className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              
+              <div className="absolute top-3 left-3 right-3 flex items-start justify-between">
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-black/60 backdrop-blur-md rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[8].views}</span>
+                </div>
+              </div>
+
+              <div className="absolute bottom-0 left-0 right-0 p-3">
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[8].title}</h3>
+              </div>
+
+              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="w-14 h-14 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center">
+                  <Play className="w-6 h-6 text-black fill-black ml-0.5" />
+                </div>
+              </div>
+            </div>
+
+            {/* Reel 10 */}
+            <div className="col-span-1 group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16]">
+              <img 
+                src={portfolioProjects[9].thumbnail} 
+                alt={portfolioProjects[9].title}
+                className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              
+              <div className="absolute top-3 left-3 right-3 flex items-start justify-between">
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-black/60 backdrop-blur-md rounded-full">
+                  <Eye className="w-3 h-3 text-white" />
+                  <span className="text-white font-bold text-xs">{portfolioProjects[9].views}</span>
+                </div>
+              </div>
+
+              <div className="absolute bottom-0 left-0 right-0 p-3">
+                <h3 className="text-sm font-bold text-white mb-1">{portfolioProjects[9].title}</h3>
+              </div>
+
+              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="w-14 h-14 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center">
+                  <Play className="w-6 h-6 text-black fill-black ml-0.5" />
+                </div>
+              </div>
+            </div>
           </div>
         )}
 

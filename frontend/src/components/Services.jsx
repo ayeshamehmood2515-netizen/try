@@ -113,7 +113,21 @@ const Services = () => {
             <div className="h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-green-500/50 transition-all duration-500 cursor-pointer">
               <div className="text-4xl mb-3">📱</div>
               <h3 className="text-xl font-bold text-white mb-2">YouTube Shorts</h3>
-              <p className="text-sm text-gray-400">Vertical format optimization</p>
+              <p className="text-sm text-gray-400 mb-3">Vertical format optimization</p>
+              <div className="space-y-1.5">
+                <div className="flex items-center gap-2 text-xs text-gray-400">
+                  <Check className="w-3 h-3 text-green-400" />
+                  <span>Attention-grabbing hooks</span>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-gray-400">
+                  <Check className="w-3 h-3 text-green-400" />
+                  <span>Trending format styles</span>
+                </div>
+                <div className="flex items-center gap-2 text-xs text-gray-400">
+                  <Check className="w-3 h-3 text-green-400" />
+                  <span>Algorithm-friendly edits</span>
+                </div>
+              </div>
             </div>
           </div>
 

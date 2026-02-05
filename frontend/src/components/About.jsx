@@ -67,7 +67,7 @@ const About = () => {
 
         {/* Journey timeline */}
         <div className="max-w-4xl mx-auto">
-          <h3 className="text-3xl font-semibold text-white text-center mb-12 scroll-animate-scale">
+          <h3 className="text-3xl font-semibold text-white text-center mb-12 scroll-animate-scale drop-shadow-lg">
             My Journey
           </h3>
           <div className="space-y-8">

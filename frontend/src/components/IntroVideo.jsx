@@ -10,15 +10,15 @@ const IntroVideo = () => {
   };
 
   return (
-    <section className="py-24 bg-[#0a0a0a] scroll-animate">
+    <section className="py-24 relative scroll-animate">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
           <div className="text-center mb-12 scroll-animate-blur">
-            <h2 className="section-heading text-white mb-4">
+            <h2 className="section-heading text-white mb-4 drop-shadow-lg">
               Watch My Intro
             </h2>
-            <p className="body-large text-[#aaa] max-w-2xl mx-auto">
+            <p className="body-large text-[#ddd] max-w-2xl mx-auto drop-shadow-md">
               See how I transform raw footage into viral content that gets millions of views
             </p>
           </div>

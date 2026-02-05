@@ -15,7 +15,7 @@ const Services = () => {
   };
 
   return (
-    <section className="py-24 bg-[#0a0a0a] scroll-animate relative overflow-hidden">
+    <section className="py-24 relative overflow-hidden scroll-animate">
       {/* Animated background */}
       <div className="absolute inset-0 opacity-10 pointer-events-none">
         <div className="absolute top-1/2 left-1/3 w-96 h-96 bg-[#d987ff] rounded-full filter blur-[140px] animate-float"></div>
@@ -25,10 +25,10 @@ const Services = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
         <div className="text-center mb-16 scroll-animate-blur">
-          <h2 className="section-heading text-white mb-4">
+          <h2 className="section-heading text-white mb-4 drop-shadow-lg">
             Services I Offer
           </h2>
-          <p className="body-large text-[#aaa] max-w-2xl mx-auto">
+          <p className="body-large text-[#ddd] max-w-2xl mx-auto drop-shadow-md">
             Specialized editing services tailored for modern content creators who want results, not just edits
           </p>
         </div>

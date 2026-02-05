@@ -5,37 +5,35 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#151515] border-t border-[#d987ff]/10">
-      <div className="container mx-auto px-4 py-12">
+    <footer className="relative border-t border-[#d987ff]/10 py-12">
+      <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <img 
-              src="https://customer-assets.emergentagent.com/job_109cc42f-4003-4bc7-84cf-90055b007f77/artifacts/z1qdnejj_LOGO.jpg" 
-              alt="AMStudios Logo" 
-              className="h-20 object-contain mb-4"
-            />
-            <p className="text-[#aaa] text-sm">
-              Creating premium edits in every niche
+            <h3 className="text-2xl font-bold bg-gradient-to-r from-[#d987ff] to-[#ff84e4] bg-clip-text text-transparent mb-4">
+              Ayesha Mehmood
+            </h3>
+            <p className="text-[#ddd] text-sm drop-shadow-md">
+              Creating premium edits that go viral
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-white font-semibold mb-4">Quick Links</h3>
+            <h3 className="text-white font-semibold mb-4 drop-shadow-lg">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <a href="#portfolio" className="nav-link text-[#aaa] hover:text-[#ffd1e7]">
+                <a href="#portfolio" className="nav-link text-[#ddd] hover:text-[#ffd1e7]">
                   Portfolio
                 </a>
               </li>
               <li>
-                <a href="#about" className="nav-link text-[#aaa] hover:text-[#ffd1e7]">
+                <a href="#about" className="nav-link text-[#ddd] hover:text-[#ffd1e7]">
                   About
                 </a>
               </li>
               <li>
-                <a href="#services" className="nav-link text-[#aaa] hover:text-[#ffd1e7]">
+                <a href="#services" className="nav-link text-[#ddd] hover:text-[#ffd1e7]">
                   Services
                 </a>
               </li>
@@ -44,7 +42,7 @@ const Footer = () => {
                   href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="nav-link text-[#aaa] hover:text-[#ffd1e7]"
+                  className="nav-link text-[#ddd] hover:text-[#ffd1e7]"
                 >
                   Upwork Profile
                 </a>
@@ -54,35 +52,35 @@ const Footer = () => {
 
           {/* Social Media */}
           <div>
-            <h3 className="text-white font-semibold mb-4">Connect</h3>
+            <h3 className="text-white font-semibold mb-4 drop-shadow-lg">Connect</h3>
             <div className="flex gap-4">
               <a 
                 href="#" 
-                className="w-10 h-10 rounded-full bg-[#1a0b1f] border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 rounded-full bg-[#1a0b1f]/80 backdrop-blur-sm border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
                 aria-label="Instagram"
               >
-                <Instagram className="w-5 h-5 text-[#aaa] hover:text-[#d987ff]" />
+                <Instagram className="w-5 h-5 text-[#ddd] hover:text-[#d987ff]" />
               </a>
               <a 
                 href="#" 
-                className="w-10 h-10 rounded-full bg-[#1a0b1f] border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 rounded-full bg-[#1a0b1f]/80 backdrop-blur-sm border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
                 aria-label="Twitter"
               >
-                <Twitter className="w-5 h-5 text-[#aaa] hover:text-[#d987ff]" />
+                <Twitter className="w-5 h-5 text-[#ddd] hover:text-[#d987ff]" />
               </a>
               <a 
                 href="#" 
-                className="w-10 h-10 rounded-full bg-[#1a0b1f] border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 rounded-full bg-[#1a0b1f]/80 backdrop-blur-sm border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
                 aria-label="LinkedIn"
               >
-                <Linkedin className="w-5 h-5 text-[#aaa] hover:text-[#d987ff]" />
+                <Linkedin className="w-5 h-5 text-[#ddd] hover:text-[#d987ff]" />
               </a>
               <a 
                 href="#" 
-                className="w-10 h-10 rounded-full bg-[#1a0b1f] border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 rounded-full bg-[#1a0b1f]/80 backdrop-blur-sm border border-[#d987ff]/20 hover:border-[#d987ff] flex items-center justify-center transition-all duration-300 hover:scale-110"
                 aria-label="YouTube"
               >
-                <Youtube className="w-5 h-5 text-[#aaa] hover:text-[#d987ff]" />
+                <Youtube className="w-5 h-5 text-[#ddd] hover:text-[#d987ff]" />
               </a>
             </div>
           </div>
@@ -90,8 +88,8 @@ const Footer = () => {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-[#d987ff]/10 text-center">
-          <p className="text-[#717171] text-sm">
-            © {currentYear} AMStudios. All rights reserved.
+          <p className="text-[#bbb] text-sm drop-shadow-md">
+            © {currentYear} Ayesha Mehmood. All rights reserved.
           </p>
         </div>
       </div>

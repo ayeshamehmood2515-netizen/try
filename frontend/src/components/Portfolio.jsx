@@ -16,7 +16,7 @@ const Portfolio = () => {
   }
 
   return (
-    <section id="portfolio" className="py-24 bg-[#0a0a0a] scroll-animate relative overflow-hidden">
+    <section id="portfolio" className="py-24 relative scroll-animate overflow-hidden">
       {/* Glowing background elements */}
       <div className="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
         <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-[#d987ff] rounded-full filter blur-[150px] animate-glow"></div>
@@ -26,10 +26,10 @@ const Portfolio = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
         <div className="text-center mb-16 scroll-animate-blur">
-          <h2 className="section-heading text-white mb-4">
+          <h2 className="section-heading text-white mb-4 drop-shadow-lg">
             Viral Content Portfolio
           </h2>
-          <p className="body-large text-[#aaa] max-w-2xl mx-auto mb-8">
+          <p className="body-large text-[#ddd] max-w-2xl mx-auto mb-8 drop-shadow-md">
             From Instagram reels that break the internet to podcasts that captivate audiences—here's what happens when creativity meets strategy
           </p>
 
@@ -263,7 +263,7 @@ const Portfolio = () => {
 
         {/* Bottom CTA */}
         <div className="text-center mt-16 scroll-animate-scale">
-          <p className="text-[#aaa] mb-6">Want to see more? Each reel is crafted with precision to maximize engagement</p>
+          <p className="text-[#ddd] mb-6 drop-shadow-md">Want to see more? Each reel is crafted with precision to maximize engagement</p>
           <button className="cta-button bg-gradient-to-r from-[#d987ff] to-[#ff84e4] border-0 hover:shadow-2xl hover:shadow-[#d987ff]/50">
             View Full Portfolio on Instagram
           </button>

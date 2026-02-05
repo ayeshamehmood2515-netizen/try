@@ -14,7 +14,7 @@ const Hero = () => {
   return (
     <section className="hero-section relative overflow-hidden">
       {/* Animated gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#1a0b1f] to-[#0a0a0a]">
+      <div className="absolute inset-0">
         <div className="absolute inset-0 opacity-40">
           <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-[#d987ff] rounded-full mix-blend-screen filter blur-[140px] animate-float"></div>
           <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[140px] animate-float" style={{ animationDelay: '2s' }}></div>

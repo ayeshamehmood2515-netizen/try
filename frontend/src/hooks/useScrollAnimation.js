@@ -23,8 +23,8 @@ export const useScrollAnimation = () => {
       });
     }, observerOptions);
 
-    // Observe all elements with scroll-animate class
-    const elements = document.querySelectorAll('.scroll-animate');
+    // Observe all elements with scroll-animate classes
+    const elements = document.querySelectorAll('.scroll-animate, .scroll-animate-scale, .scroll-animate-left, .scroll-animate-right, .scroll-animate-blur, .scroll-animate-rotate');
     elements.forEach(el => observer.observe(el));
 
     return () => observer.disconnect();

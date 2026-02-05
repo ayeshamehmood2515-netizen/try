@@ -4,7 +4,7 @@ import { contactData } from '../data/mockData';
 
 const Contact = () => {
   const handleUpworkClick = () => {
-    window.open(contactData.upworkUrl, '_blank');
+    window.open(contactData.upworkUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -40,20 +40,22 @@ const Contact = () => {
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <button 
-                  onClick={handleUpworkClick}
+                <a 
+                  href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="cta-button large bg-[#d987ff] border-[#d987ff] hover:bg-[#c576ea] hover:border-[#c576ea] group/btn"
                 >
                   Hire Me on Upwork
                   <ExternalLink className="ml-2 h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
-                </button>
-                <button 
-                  onClick={() => window.location.href = `mailto:${contactData.email}`}
+                </a>
+                <a 
+                  href="mailto:ayesha.mehmood2515@gmail.com"
                   className="cta-button large group/btn"
                 >
                   Send Email
                   <Mail className="ml-2 h-4 w-4" />
-                </button>
+                </a>
               </div>
 
               {/* Upwork link */}

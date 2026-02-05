@@ -148,9 +148,14 @@ const Services = () => {
             <div className="text-center">
               <h3 className="text-3xl font-bold text-white mb-4">Not sure what you need?</h3>
               <p className="text-lg text-gray-300 mb-8">Let's chat about your content goals.</p>
-              <button className="px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-2xl hover:shadow-2xl transition-all duration-300">
-                Schedule a Call
-              </button>
+              <a 
+                href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-2xl hover:shadow-2xl hover:shadow-purple-500/30 transition-all duration-300"
+              >
+                Message Me
+              </a>
             </div>
           </div>
         </div>

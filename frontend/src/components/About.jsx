@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { TrendingUp, Users, Award, Target, Sparkles, Zap, Heart } from 'lucide-react';
 
 const About = () => {
-  const [activeYear, setActiveYear] = useState(2024);
+  const [activeYear, setActiveYear] = useState(2025);
 
   const journeySteps = [
     {
@@ -13,21 +13,21 @@ const About = () => {
       color: "from-yellow-400 to-orange-400"
     },
     {
-      year: 2021,
+      year: 2023,
       title: "First Viral Hit",
       description: "A fashion reel hit 5M views overnight. Brands started calling. The game changed.",
       icon: Zap,
       color: "from-purple-400 to-pink-400"
     },
     {
-      year: 2022,
+      year: 2024,
       title: "Podcast Revolution",
       description: "Expanded into long-form. Helped launch 50+ successful podcast shows with premium editing.",
       icon: Heart,
       color: "from-blue-400 to-cyan-400"
     },
     {
-      year: 2024,
+      year: 2025,
       title: "Content Strategist",
       description: "Now partnering with top creators and brands to create content that doesn't just go viral—it converts.",
       icon: Target,

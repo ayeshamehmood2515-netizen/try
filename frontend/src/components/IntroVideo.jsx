@@ -10,11 +10,11 @@ const IntroVideo = () => {
   };
 
   return (
-    <section className="py-24 bg-[#151515]">
+    <section className="py-24 bg-[#151515] scroll-animate">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
-          <div className="text-center mb-12">
+          <div className="text-center mb-12 scroll-animate-blur">
             <h2 className="section-heading text-white mb-4">
               Meet the Editor
             </h2>
@@ -24,7 +24,7 @@ const IntroVideo = () => {
           </div>
 
           {/* Video container */}
-          <div className="relative group">
+          <div className="relative group scroll-animate-scale">
             {/* Glass card wrapper */}
             <div className="relative overflow-hidden rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] p-1">
               <div className="relative aspect-video bg-[#151515] rounded-lg overflow-hidden">

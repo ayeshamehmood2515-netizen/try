@@ -16,8 +16,8 @@ const Hero = () => {
       {/* Animated gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#151515] via-[#1a0b1f] to-[#151515]">
         <div className="absolute inset-0 opacity-30">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#d987ff] rounded-full mix-blend-screen filter blur-[128px] animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[128px] animate-pulse delay-1000"></div>
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#d987ff] rounded-full mix-blend-screen filter blur-[128px] animate-float"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[128px] animate-float" style={{ animationDelay: '2s' }}></div>
         </div>
       </div>
 

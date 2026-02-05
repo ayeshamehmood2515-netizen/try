@@ -16,10 +16,10 @@ const Portfolio = () => {
   }
 
   return (
-    <section id="portfolio" className="py-24 bg-[#0f0715]">
+    <section id="portfolio" className="py-24 bg-[#0f0715] scroll-animate">
       <div className="container mx-auto px-4">
         {/* Section header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-animate-blur">
           <h2 className="section-heading text-white mb-4">
             Featured Projects
           </h2>
@@ -42,7 +42,8 @@ const Portfolio = () => {
         {/* Portfolio grid */}
         <div className="portfolio-grid">
           {filteredProjects.length > 0 && filteredProjects[0] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0s' }}>
+            <div className="grid-item group stagger-item"
+              style={{ animationDelay: '0s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[0].thumbnail} alt={filteredProjects[0].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -73,7 +74,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 1 && filteredProjects[1] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.1s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.1s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[1].thumbnail} alt={filteredProjects[1].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -104,7 +105,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 2 && filteredProjects[2] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.2s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[2].thumbnail} alt={filteredProjects[2].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -136,7 +137,7 @@ const Portfolio = () => {
           
           {/* Continue for projects 3-7 with same pattern */}
           {filteredProjects.length > 3 && filteredProjects[3] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.3s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.3s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[3].thumbnail} alt={filteredProjects[3].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -167,7 +168,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 4 && filteredProjects[4] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.4s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[4].thumbnail} alt={filteredProjects[4].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -198,7 +199,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 5 && filteredProjects[5] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.5s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.5s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[5].thumbnail} alt={filteredProjects[5].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -229,7 +230,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 6 && filteredProjects[6] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.6s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.6s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[6].thumbnail} alt={filteredProjects[6].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -260,7 +261,7 @@ const Portfolio = () => {
           )}
           
           {filteredProjects.length > 7 && filteredProjects[7] && (
-            <div className="grid-item group animate-fade-in" style={{ animationDelay: '0.7s' }}>
+            <div className="grid-item group stagger-item" style={{ animationDelay: '0.7s' }}>
               <div className="project-card relative h-full overflow-hidden cursor-pointer">
                 <div className="relative h-64 overflow-hidden">
                   <img src={filteredProjects[7].thumbnail} alt={filteredProjects[7].title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />

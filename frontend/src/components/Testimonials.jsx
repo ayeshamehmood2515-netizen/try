@@ -4,15 +4,15 @@ import { Star, Quote } from 'lucide-react';
 
 const Testimonials = () => {
   return (
-    <section className="py-24 bg-[#0f0715] scroll-animate">
+    <section className="py-24 bg-[#050505] scroll-animate">
       <div className="container mx-auto px-4">
         {/* Section header */}
         <div className="text-center mb-16 scroll-animate-blur">
           <h2 className="section-heading text-white mb-4">
-            Client Testimonials
+            What Clients Say
           </h2>
           <p className="body-large text-[#aaa] max-w-2xl mx-auto">
-            Don't just take my word for it—hear what clients have to say about their experience working with AMStudios
+            Real results from real creators and brands who trusted me with their content
           </p>
         </div>
 

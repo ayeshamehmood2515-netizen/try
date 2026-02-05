@@ -10,16 +10,16 @@ const IntroVideo = () => {
   };
 
   return (
-    <section className="py-24 bg-[#151515] scroll-animate">
+    <section className="py-24 bg-[#0a0a0a] scroll-animate">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
           <div className="text-center mb-12 scroll-animate-blur">
             <h2 className="section-heading text-white mb-4">
-              Meet the Editor
+              Watch My Intro
             </h2>
             <p className="body-large text-[#aaa] max-w-2xl mx-auto">
-              Watch my introduction video to learn more about my approach, process, and passion for creating premium edits
+              See how I transform raw footage into viral content that gets millions of views
             </p>
           </div>
 

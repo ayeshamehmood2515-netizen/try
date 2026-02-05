@@ -76,7 +76,7 @@ const About = () => {
               <div className="pb-8">
                 <div className="flex items-center gap-4 mb-2">
                   <span className="service-button bg-[#d987ff] border-[#d987ff]">2018</span>
-                  <h4 className="text-xl font-semibold text-white">The Beginning</h4>
+                  <h4 className="!font-semibold !text-xl text-white">The Beginning</h4>
                 </div>
                 <p className="body-medium text-[#aaa]">Started my journey in video editing, learning the fundamentals and developing my unique style.</p>
               </div>
@@ -117,8 +117,8 @@ const About = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default About;

@@ -60,14 +60,15 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 - Purple accent borders on hover
 
 **4. About Section** (`/app/frontend/src/components/About.jsx`)
-- Professional description and value proposition
+- Interactive journey timeline with year buttons (2019, 2021, 2022, 2024)
+- Content changes on click with smooth animations
 - Stats grid with 4 key metrics:
-  - 500+ Projects Completed
-  - 200+ Happy Clients
-  - 15+ Niches Mastered
-  - 98% Client Satisfaction
-- Career journey timeline with 4 milestones (2018-2024)
-- Icon integration (TrendingUp, Users, Award, Target)
+  - 1000+ Viral Reels
+  - 50M+ Total Views
+  - 150+ Podcasts
+  - 95% Retention
+- "What Makes My Edits Different" skills section
+- Icon integration (TrendingUp, Users, Award, Target, Sparkles, Zap, Heart)
 - Hover glow effects on stat cards
 
 **5. Services Section** (`/app/frontend/src/components/Services.jsx`)

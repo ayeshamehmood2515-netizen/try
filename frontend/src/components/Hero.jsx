@@ -1,100 +1,98 @@
-import React from 'react';
-import { ArrowRight, Play, Sparkles } from 'lucide-react';
-import { heroData } from '../data/mockData';
+import React, { useState, useEffect } from 'react';
+import { ArrowRight, Play, Sparkles, ChevronDown } from 'lucide-react';
 
 const Hero = () => {
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    const handleMouseMove = (e) => {
+      setMousePosition({ x: e.clientX, y: e.clientY });
+    };
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
   const scrollToPortfolio = () => {
     document.getElementById('portfolio')?.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const handleUpworkClick = () => {
-    window.open('https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6', '_blank');
-  };
-
   return (
-    <section className="hero-section relative overflow-hidden">
-      {/* Animated gradient background */}
-      <div className="absolute inset-0">
-        <div className="absolute inset-0 opacity-40">
-          <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-[#d987ff] rounded-full mix-blend-screen filter blur-[140px] animate-float"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-[#ff84e4] rounded-full mix-blend-screen filter blur-[140px] animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/2 w-[400px] h-[400px] bg-[#c576ea] rounded-full mix-blend-screen filter blur-[120px] animate-float" style={{ animationDelay: '4s' }}></div>
-        </div>
-        
-        {/* Animated grid overlay */}
-        <div className="absolute inset-0 opacity-[0.03]" style={{
-          backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)',
-          backgroundSize: '50px 50px'
-        }}></div>
-      </div>
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Animated cursor follower */}
+      <div 
+        className="pointer-events-none fixed w-96 h-96 rounded-full bg-gradient-to-r from-purple-500/20 to-pink-500/20 blur-3xl transition-all duration-300 ease-out z-0"
+        style={{
+          left: mousePosition.x - 192,
+          top: mousePosition.y - 192,
+        }}
+      />
 
-      <div className="relative z-10 container mx-auto px-4 h-screen flex items-center">
-        <div className="max-w-6xl mx-auto text-center w-full">
-          {/* Premium badge */}
-          <div className="mb-8 flex justify-center animate-fade-in">
-            <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#d987ff]/20 to-[#ff84e4]/20 border border-[#d987ff]/30 backdrop-blur-sm">
-              <Sparkles className="w-4 h-4 text-[#d987ff] animate-pulse" />
-              <span className="text-[#ffd1e7] text-sm font-medium uppercase tracking-wider">Premium Content Creator</span>
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="max-w-7xl mx-auto">
+          {/* Small intro */}
+          <div className="mb-8 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-500/30 bg-purple-500/5 backdrop-blur-sm">
+              <Sparkles className="w-4 h-4 text-purple-400" />
+              <span className="text-sm text-gray-300 font-medium">Premium Content Creator</span>
             </div>
           </div>
 
-          {/* Main headline */}
-          <h1 className="hero-heading text-white mb-6 animate-slide-up animate-blur-in">
-            {heroData.title}
-          </h1>
+          {/* Main heading */}
+          <div className="space-y-6 mb-12">
+            <h1 className="text-7xl md:text-8xl lg:text-9xl font-black tracking-tight animate-slide-up">
+              <span className="block text-white">AYESHA</span>
+              <span className="block bg-gradient-to-r from-purple-400 via-pink-400 to-purple-400 bg-clip-text text-transparent animate-gradient">MEHMOOD</span>
+            </h1>
+            
+            <p className="text-xl md:text-2xl text-gray-400 max-w-2xl animate-slide-up delay-100 leading-relaxed">
+              Transforming raw footage into viral content that generates <span className="text-white font-semibold">50M+ views</span> and captivates millions.
+            </p>
+          </div>
 
-          {/* Tagline with gradient */}
-          <p className="text-2xl md:text-3xl font-semibold bg-gradient-to-r from-[#d987ff] via-[#ff84e4] to-[#ffd1e7] bg-clip-text text-transparent mb-4 animate-slide-up delay-100">
-            {heroData.tagline}
-          </p>
-
-          {/* Subtitle */}
-          <p className="text-lg md:text-xl text-[#aaa] max-w-3xl mx-auto mb-12 animate-slide-up delay-200">
-            {heroData.subtitle}
-          </p>
-
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up delay-300">
+          {/* CTAs */}
+          <div className="flex flex-wrap gap-4 animate-slide-up delay-200">
             <button 
               onClick={scrollToPortfolio}
-              className="cta-button large group bg-gradient-to-r from-[#d987ff] to-[#ff84e4] border-0 hover:shadow-2xl hover:shadow-[#d987ff]/50"
+              className="group px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-gray-100 transition-all duration-300 flex items-center gap-2 hover:gap-4"
             >
-              {heroData.ctaText}
-              <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+              View Portfolio
+              <ArrowRight className="w-5 h-5 transition-all duration-300" />
             </button>
+            
             <button 
-              onClick={handleUpworkClick}
-              className="cta-button large bg-transparent border-2 border-[#d987ff] text-[#d987ff] hover:bg-[#d987ff] hover:text-white"
+              onClick={() => window.open('https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6', '_blank')}
+              className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 transition-all duration-300 backdrop-blur-sm"
             >
-              {heroData.secondaryCtaText}
-              <Play className="ml-2 h-4 w-4" />
+              Hire Me
             </button>
           </div>
 
-          {/* Social proof badges */}
-          <div className="mt-16 flex flex-wrap justify-center gap-8 text-sm animate-fade-in delay-500">
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-[#d987ff] animate-pulse"></div>
-              <span className="text-[#aaa]">50M+ Views Generated</span>
+          {/* Stats */}
+          <div className="mt-20 grid grid-cols-3 gap-8 max-w-3xl animate-fade-in delay-300">
+            <div className="text-center">
+              <div className="text-4xl font-bold text-white mb-2">1000+</div>
+              <div className="text-sm text-gray-500 uppercase tracking-wider">Viral Reels</div>
             </div>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-[#ff84e4] animate-pulse"></div>
-              <span className="text-[#aaa]">1000+ Viral Reels</span>
+            <div className="text-center border-x border-white/10">
+              <div className="text-4xl font-bold text-white mb-2">50M+</div>
+              <div className="text-sm text-gray-500 uppercase tracking-wider">Total Views</div>
             </div>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-[#ffd1e7] animate-pulse"></div>
-              <span className="text-[#aaa]">150+ Podcasts Edited</span>
-            </div>
-          </div>
-
-          {/* Scroll indicator */}
-          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <div className="w-6 h-10 border-2 border-[#d987ff] rounded-full flex justify-center p-2">
-              <div className="w-1 h-3 bg-[#d987ff] rounded-full animate-scroll"></div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-white mb-2">150+</div>
+              <div className="text-sm text-gray-500 uppercase tracking-wider">Podcasts Edited</div>
             </div>
           </div>
         </div>
       </div>
+
+      {/* Scroll indicator */}
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+        <ChevronDown className="w-6 h-6 text-white/50" />
+      </div>
+
+      {/* Background gradient orbs */}
+      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-purple-500/30 rounded-full blur-3xl animate-pulse" />
+      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-pink-500/30 rounded-full blur-3xl animate-pulse delay-1000" />
     </section>
   );
 };

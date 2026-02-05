@@ -76,6 +76,50 @@ async def get_status_checks():
     
     return status_checks
 
+# Content Management API
+@api_router.get("/content")
+async def get_all_content():
+    """Get all editable content"""
+    content_list = await db.site_content.find({}, {"_id": 0}).to_list(1000)
+    # Convert to dict with content_key as key
+    content_dict = {item['content_key']: item['content_value'] for item in content_list}
+    return content_dict
+
+@api_router.put("/content")
+async def update_content(update: ContentUpdate):
+    """Update a single content item"""
+    now = datetime.now(timezone.utc).isoformat()
+    
+    await db.site_content.update_one(
+        {"content_key": update.content_key},
+        {"$set": {
+            "content_key": update.content_key,
+            "content_value": update.content_value,
+            "updated_at": now
+        }},
+        upsert=True
+    )
+    
+    return {"success": True, "content_key": update.content_key}
+
+@api_router.post("/content/bulk")
+async def update_bulk_content(updates: List[ContentUpdate]):
+    """Update multiple content items at once"""
+    now = datetime.now(timezone.utc).isoformat()
+    
+    for update in updates:
+        await db.site_content.update_one(
+            {"content_key": update.content_key},
+            {"$set": {
+                "content_key": update.content_key,
+                "content_value": update.content_value,
+                "updated_at": now
+            }},
+            upsert=True
+        )
+    
+    return {"success": True, "updated_count": len(updates)}
+
 # Include the router in the main app
 app.include_router(api_router)
 

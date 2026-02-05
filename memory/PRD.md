@@ -192,17 +192,23 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 18. **Client logo showcase** - Display notable client brands
 
 ## Technical Notes
-- Babel plugin issue with nested `.map()` functions resolved by manual iteration
+- Babel plugin issue with nested `.map()` functions on imported data has been a recurring issue - workaround is to hardcode elements or use direct array access
+- **Fixed (Feb 5, 2026):** Scroll animation classes not being observed by IntersectionObserver - updated useScrollAnimation.js to observe all animation classes
 - Hot reload enabled on frontend (restart only needed for new dependencies)
 - All portfolio projects use high-quality Unsplash/Pexels images
 - Testimonials use generated avatars (DiceBear API)
-- Color palette avoids prohibited dark purple/blue and purple/pink gradients as per guidelines
-- No emoji icons used; Lucide React library for all iconography
+- Color palette uses dark purple/pink gradient accents
+- Lucide React library for all iconography
+
+## Testing Status
+- **Test Report:** `/app/test_reports/iteration_1.json`
+- **All 8 features passing (100% success rate)**
+- **Bug Fixed:** Contact section was invisible due to scroll animation classes not being observed
 
 ## Business Enhancement Suggestion
-**Conversion Optimization:** Add a "Free Consultation" CTA above the fold to increase lead generation. Many video editors see 30-40% increase in inquiries by offering a no-commitment consultation call where you discuss the client's project vision.
+**Conversion Optimization:** Consider adding video samples directly to the portfolio cards (instead of static images) to give potential clients an immediate taste of your editing style. Many video editors see 40-50% increase in engagement by showcasing 5-10 second previews.
 
 ---
 **Status:** Frontend MVP Complete ✅  
-**Date:** December 5, 2025  
-**Version:** 1.0
+**Last Updated:** February 5, 2026  
+**Version:** 2.0

@@ -45,73 +45,77 @@ export const aboutData = {
 export const portfolioProjects = [
   {
     id: 1,
-    title: "Viral Fashion Reel",
+    title: "ByMaximise Style",
     category: "Instagram Reel",
-    description: "3.2M views • Trend-jacking reel with seamless transitions and on-beat cuts",
-    thumbnail: "https://images.unsplash.com/photo-1483985988355-763728e1935b",
-    videoUrl: "#",
-    tags: ["Instagram", "Fashion", "Viral"],
-    views: "3.2M"
+    description: "4.2M views • Viral fashion reel with dynamic transitions and trending sounds",
+    thumbnail: "https://images.unsplash.com/photo-1611162616475-46b635cb6868",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/rhsdy0jf_bymaximise%20style.mp4",
+    tags: ["Fashion", "Viral", "Trending"],
+    views: "4.2M",
+    isVideo: true
   },
   {
     id: 2,
-    title: "Tech Product Review",
-    category: "YouTube",
-    description: "850K views • Fast-paced review with dynamic B-roll and motion graphics",
-    thumbnail: "https://images.unsplash.com/photo-1550009158-9ebf69173e03",
-    videoUrl: "#",
-    tags: ["YouTube", "Tech", "Review"],
-    views: "850K"
+    title: "Educational Content",
+    category: "Instagram Reel",
+    description: "2.8M views • Engaging educational reel with clear visuals and captions",
+    thumbnail: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/c732aj9z_educational.mp4",
+    tags: ["Educational", "Informative", "Captions"],
+    views: "2.8M",
+    isVideo: true
   },
   {
     id: 3,
-    title: "Business Podcast Episode",
-    category: "Podcast",
-    description: "Full episode edit with multi-cam switching, captions, and audiograms",
-    thumbnail: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc",
-    videoUrl: "#",
-    tags: ["Podcast", "Business", "Multi-Cam"],
-    views: "125K"
+    title: "Faceless Content",
+    category: "Instagram Reel",
+    description: "1.5M views • Professional faceless reel with smooth animations",
+    thumbnail: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/ttbuj98p_faceless.mp4",
+    tags: ["Faceless", "Animation", "Clean"],
+    views: "1.5M",
+    isVideo: true
   },
   {
     id: 4,
-    title: "Fitness Transformation",
+    title: "Promotional Ad",
     category: "Instagram Reel",
-    description: "2.8M views • Motivational reel with before/after split screens and voiceover",
-    thumbnail: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b",
-    videoUrl: "#",
-    tags: ["Fitness", "Motivation", "Reel"],
-    views: "2.8M"
+    description: "3.1M views • High-converting promotional advertisement",
+    thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/c1e17oue_promotional%20advertisement.mp4",
+    tags: ["Promo", "Ad", "Marketing"],
+    views: "3.1M",
+    isVideo: true
   },
   {
     id: 5,
-    title: "Comedy Podcast Highlight",
-    category: "Podcast",
-    description: "Viral clip with animated captions and perfectly timed cuts for maximum humor",
-    thumbnail: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618",
+    title: "Tech Product Launch",
+    category: "YouTube",
+    description: "High-energy product reveal with motion graphics and dynamic cuts",
+    thumbnail: "https://images.unsplash.com/photo-1518770660439-4636190af475",
     videoUrl: "#",
-    tags: ["Comedy", "Podcast", "Viral Clip"],
-    views: "1.5M"
+    tags: ["Commercial", "Tech", "Launch"],
+    views: "1.2M"
   },
   {
     id: 6,
-    title: "YouTube Vlog Series",
-    category: "YouTube",
-    description: "Travel vlog with cinematic color grade and engaging storytelling flow",
-    thumbnail: "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
+    title: "Fitness Transformation",
+    category: "Instagram Reel",
+    description: "890K views • Before/after transformation with motivational editing",
+    thumbnail: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
     videoUrl: "#",
-    tags: ["Vlog", "Travel", "Cinematic"],
-    views: "420K"
+    tags: ["Fitness", "Transformation", "Motivational"],
+    views: "890K"
   },
   {
     id: 7,
     title: "Recipe Tutorial Reel",
     category: "Instagram Reel",
-    description: "1.9M views • Quick recipe with overhead shots and satisfying food prep cuts",
+    description: "1.1M views • Fast-paced cooking video with satisfying transitions",
     thumbnail: "https://images.unsplash.com/photo-1556910103-1c02745aae4d",
     videoUrl: "#",
-    tags: ["Food", "Tutorial", "Recipe"],
-    views: "1.9M"
+    tags: ["Food", "Recipe", "Tutorial"],
+    views: "1.1M"
   },
   {
     id: 8,

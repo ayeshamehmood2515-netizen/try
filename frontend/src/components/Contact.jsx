@@ -1,9 +1,10 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { ArrowRight, ExternalLink, Mail, ChevronDown } from 'lucide-react';
+import { ArrowRight, ExternalLink, Mail, ChevronDown, Copy, Check } from 'lucide-react';
 import { contactData } from '../data/mockData';
 
 const Contact = () => {
   const [showHireMenu, setShowHireMenu] = useState(false);
+  const [copied, setCopied] = useState(false);
   const menuRef = useRef(null);
 
   useEffect(() => {
@@ -15,6 +16,18 @@ const Contact = () => {
     document.addEventListener('mousedown', handleClickOutside);
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
+
+  const copyEmail = async (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    try {
+      await navigator.clipboard.writeText('ayesha.mehmood2515@gmail.com');
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch (err) {
+      console.error('Failed to copy:', err);
+    }
+  };
 
   return (
     <section className="py-24 bg-[#0f0715] relative overflow-hidden scroll-animate">
@@ -59,7 +72,7 @@ const Contact = () => {
                   </button>
                   
                   {showHireMenu && (
-                    <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-72 bg-[#1a0b1f] border border-purple-500/30 rounded-2xl shadow-2xl shadow-purple-500/20 overflow-hidden z-50 animate-fade-in">
+                    <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-80 bg-[#1a0b1f] border border-purple-500/30 rounded-2xl shadow-2xl shadow-purple-500/20 overflow-hidden z-50 animate-fade-in">
                       <a 
                         href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
                         target="_blank"
@@ -72,16 +85,24 @@ const Contact = () => {
                           <div className="text-xs text-gray-400">Top Rated Plus Freelancer</div>
                         </div>
                       </a>
-                      <a 
-                        href="mailto:ayesha.mehmood2515@gmail.com"
-                        className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors"
-                      >
-                        <Mail className="w-5 h-5 text-purple-400" />
-                        <div>
+                      <div className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors">
+                        <Mail className="w-5 h-5 text-purple-400 flex-shrink-0" />
+                        <div className="flex-grow min-w-0">
                           <div className="font-semibold">Contact via Email</div>
-                          <div className="text-xs text-gray-400">ayesha.mehmood2515@gmail.com</div>
+                          <div className="text-xs text-gray-400 truncate">ayesha.mehmood2515@gmail.com</div>
                         </div>
-                      </a>
+                        <button 
+                          onClick={copyEmail}
+                          className="flex-shrink-0 p-2 hover:bg-purple-500/30 rounded-lg transition-colors"
+                          title="Copy email"
+                        >
+                          {copied ? (
+                            <Check className="w-4 h-4 text-green-400" />
+                          ) : (
+                            <Copy className="w-4 h-4 text-gray-400" />
+                          )}
+                        </button>
+                      </div>
                     </div>
                   )}
                 </div>

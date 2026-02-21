@@ -312,7 +312,16 @@ const Portfolio = () => {
               onDeselect={handleDeselectVideo}
             />
             
-            {/* Reel 5 - Fitness */}
+            {/* Reel 5 - Finance Educational */}
+            <VideoReelCard 
+              project={portfolioProjects[4]} 
+              isActive={activeVideoId === portfolioProjects[4].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[4].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
+            
+            {/* Reel 6 - Highlight Reel */}
             <VideoReelCard 
               project={portfolioProjects[5]} 
               isActive={activeVideoId === portfolioProjects[5].id}
@@ -321,7 +330,7 @@ const Portfolio = () => {
               onDeselect={handleDeselectVideo}
             />
             
-            {/* Reel 6 - Recipe */}
+            {/* Reel 7 - Real Estate */}
             <VideoReelCard 
               project={portfolioProjects[6]} 
               isActive={activeVideoId === portfolioProjects[6].id}
@@ -330,20 +339,20 @@ const Portfolio = () => {
               onDeselect={handleDeselectVideo}
             />
             
-            {/* Reel 7 - Lifestyle */}
+            {/* Reel 8 - Talking Head */}
             <VideoReelCard 
-              project={portfolioProjects[8]} 
-              isActive={activeVideoId === portfolioProjects[8].id}
-              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[8].id}
+              project={portfolioProjects[7]} 
+              isActive={activeVideoId === portfolioProjects[7].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[7].id}
               onSelect={handleSelectVideo}
               onDeselect={handleDeselectVideo}
             />
             
-            {/* Reel 8 - Product Showcase */}
+            {/* Reel 9 - UGC Ad */}
             <VideoReelCard 
-              project={portfolioProjects[9]} 
-              isActive={activeVideoId === portfolioProjects[9].id}
-              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[9].id}
+              project={portfolioProjects[8]} 
+              isActive={activeVideoId === portfolioProjects[8].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[8].id}
               onSelect={handleSelectVideo}
               onDeselect={handleDeselectVideo}
             />

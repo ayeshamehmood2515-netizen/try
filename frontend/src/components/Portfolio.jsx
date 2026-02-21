@@ -1,50 +1,58 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { portfolioProjects } from '../data/mockData';
-import { Play, Eye, TrendingUp, ArrowUpRight, Instagram, Youtube } from 'lucide-react';
+import { Play, Eye, TrendingUp, ArrowUpRight, Instagram, Youtube, Volume2, VolumeX } from 'lucide-react';
 
-// Video Card Component with hover play
+// Video Card Component - loops first 4 seconds, unmutes on click
 const VideoReelCard = ({ project, isLarge = false }) => {
   const videoRef = useRef(null);
-  const [isHovered, setIsHovered] = useState(false);
+  const [isMuted, setIsMuted] = useState(true);
 
-  const handleMouseEnter = () => {
-    setIsHovered(true);
-    if (videoRef.current && project.isVideo) {
-      videoRef.current.play().catch(() => {});
+  // Loop first 4 seconds
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video || !project.isVideo) return;
+
+    const handleTimeUpdate = () => {
+      if (video.currentTime >= 4) {
+        video.currentTime = 0;
+      }
+    };
+
+    video.addEventListener('timeupdate', handleTimeUpdate);
+    return () => video.removeEventListener('timeupdate', handleTimeUpdate);
+  }, [project.isVideo]);
+
+  // Auto-play on mount
+  useEffect(() => {
+    const video = videoRef.current;
+    if (video && project.isVideo) {
+      video.play().catch(() => {});
     }
-  };
+  }, [project.isVideo]);
 
-  const handleMouseLeave = () => {
-    setIsHovered(false);
+  const handleClick = () => {
     if (videoRef.current && project.isVideo) {
-      videoRef.current.pause();
-      videoRef.current.currentTime = 0;
+      setIsMuted(!isMuted);
+      videoRef.current.muted = !isMuted;
     }
   };
 
   if (isLarge) {
     return (
       <div 
-        className="col-span-1 md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16] md:aspect-auto"
-        onMouseEnter={handleMouseEnter}
-        onMouseLeave={handleMouseLeave}
+        className="col-span-1 md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl bg-black border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16] md:aspect-auto"
+        onClick={handleClick}
       >
         {project.isVideo ? (
-          <>
-            <img 
-              src={project.thumbnail} 
-              alt={project.title}
-              className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${isHovered ? 'opacity-0' : 'opacity-90'}`}
-            />
-            <video 
-              ref={videoRef}
-              src={project.videoUrl}
-              className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${isHovered ? 'opacity-100' : 'opacity-0'}`}
-              muted
-              loop
-              playsInline
-            />
-          </>
+          <video 
+            ref={videoRef}
+            src={project.videoUrl}
+            className="absolute inset-0 w-full h-full object-cover"
+            muted={isMuted}
+            loop
+            playsInline
+            autoPlay
+          />
         ) : (
           <img 
             src={project.thumbnail} 
@@ -52,20 +60,35 @@ const VideoReelCard = ({ project, isLarge = false }) => {
             className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-110"
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent pointer-events-none" />
         
-        <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+        <div className="absolute top-4 left-4 right-4 flex items-start justify-between pointer-events-none">
           <span className="px-3 py-1.5 bg-purple-500 text-white text-xs font-bold rounded-full flex items-center gap-1.5">
             <Instagram className="w-3.5 h-3.5" />
             REEL
           </span>
-          <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
-            <TrendingUp className="w-3.5 h-3.5 text-purple-400 animate-pulse" />
-            <span className="text-white font-bold text-xs">{project.views}</span>
+          <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
+              <TrendingUp className="w-3.5 h-3.5 text-purple-400 animate-pulse" />
+              <span className="text-white font-bold text-xs">{project.views}</span>
+            </div>
           </div>
         </div>
 
-        <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+        {/* Mute/Unmute indicator */}
+        {project.isVideo && (
+          <div className="absolute top-4 right-4 mt-10 pointer-events-none">
+            <div className="p-2 bg-black/60 backdrop-blur-md rounded-full">
+              {isMuted ? (
+                <VolumeX className="w-4 h-4 text-white" />
+              ) : (
+                <Volume2 className="w-4 h-4 text-purple-400" />
+              )}
+            </div>
+          </div>
+        )}
+
+        <div className="absolute bottom-0 left-0 right-0 p-6 pointer-events-none">
           <h3 className="text-2xl font-bold text-white mb-2">{project.title}</h3>
           <p className="text-sm text-gray-300 mb-3">{project.description}</p>
           <div className="flex gap-2 flex-wrap">
@@ -74,10 +97,11 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           </div>
         </div>
 
-        {!isHovered && (
-          <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
-            <div className="w-20 h-20 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
-              <Play className="w-9 h-9 text-black fill-black ml-1" />
+        {/* Click to unmute hint */}
+        {project.isVideo && isMuted && (
+          <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            <div className="px-4 py-2 bg-black/70 backdrop-blur-sm rounded-full text-white text-sm font-medium">
+              Click to unmute
             </div>
           </div>
         )}
@@ -87,26 +111,19 @@ const VideoReelCard = ({ project, isLarge = false }) => {
 
   return (
     <div 
-      className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16]"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
+      className="group relative overflow-hidden rounded-2xl bg-black border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16]"
+      onClick={handleClick}
     >
       {project.isVideo ? (
-        <>
-          <img 
-            src={project.thumbnail} 
-            alt={project.title}
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${isHovered ? 'opacity-0' : 'opacity-90'}`}
-          />
-          <video 
-            ref={videoRef}
-            src={project.videoUrl}
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${isHovered ? 'opacity-100' : 'opacity-0'}`}
-            muted
-            loop
-            playsInline
-          />
-        </>
+        <video 
+          ref={videoRef}
+          src={project.videoUrl}
+          className="absolute inset-0 w-full h-full object-cover"
+          muted={isMuted}
+          loop
+          playsInline
+          autoPlay
+        />
       ) : (
         <img 
           src={project.thumbnail} 
@@ -114,21 +131,30 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-110"
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
       
-      <div className="absolute top-3 left-3 right-3 flex items-start justify-between">
+      <div className="absolute top-3 left-3 right-3 flex items-start justify-between pointer-events-none">
         <div className="flex items-center gap-1.5 px-2 py-1 bg-black/60 backdrop-blur-md rounded-full">
           <Eye className="w-3 h-3 text-white" />
           <span className="text-white font-bold text-xs">{project.views}</span>
         </div>
+        {project.isVideo && (
+          <div className="p-1.5 bg-black/60 backdrop-blur-md rounded-full">
+            {isMuted ? (
+              <VolumeX className="w-3 h-3 text-white" />
+            ) : (
+              <Volume2 className="w-3 h-3 text-purple-400" />
+            )}
+          </div>
+        )}
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 p-3">
+      <div className="absolute bottom-0 left-0 right-0 p-3 pointer-events-none">
         <h3 className="text-sm font-bold text-white mb-1">{project.title}</h3>
       </div>
 
-      {!isHovered && !project.isVideo && (
-        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+      {!project.isVideo && (
+        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
           <div className="w-14 h-14 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center">
             <Play className="w-6 h-6 text-black fill-black ml-0.5" />
           </div>
@@ -197,7 +223,7 @@ const Portfolio = () => {
         {/* Reels View - Vertical Grid */}
         {activeView === 'reels' && (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 animate-fade-in">
-            {/* Reel 1 - Large (ByMaximise Style) */}
+            {/* Reel 1 - Large (Promotional Ad - now first) */}
             <VideoReelCard project={portfolioProjects[0]} isLarge={true} />
             
             {/* Reel 2 - Educational */}
@@ -206,7 +232,7 @@ const Portfolio = () => {
             {/* Reel 3 - Faceless */}
             <VideoReelCard project={portfolioProjects[2]} />
             
-            {/* Reel 4 - Promotional Ad */}
+            {/* Reel 4 - ByMaximise Style (now 4th) */}
             <VideoReelCard project={portfolioProjects[3]} />
             
             {/* Reel 5 - Fitness */}

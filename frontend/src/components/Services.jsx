@@ -66,7 +66,13 @@ const Services = () => {
               </div>
               <h3 className="text-xl font-bold text-white mb-2">YouTube Videos</h3>
               <p className="text-sm text-purple-400 mb-3">Keep them watching</p>
-              <p className="text-sm text-gray-400">Long-form retention editing.</p>
+              <div className="flex flex-wrap gap-1.5 mt-3">
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Vlogs</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Gaming</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Tech</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Education</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Reviews</span>
+              </div>
             </div>
           </div>
 

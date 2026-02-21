@@ -1,8 +1,10 @@
-import React, { useState, useEffect } from 'react';
-import { ArrowRight, Play, Sparkles, ChevronDown } from 'lucide-react';
+import React, { useState, useEffect, useRef } from 'react';
+import { ArrowRight, Play, Sparkles, ChevronDown, ExternalLink, Mail } from 'lucide-react';
 
 const Hero = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+  const [showHireMenu, setShowHireMenu] = useState(false);
+  const menuRef = useRef(null);
 
   useEffect(() => {
     const handleMouseMove = (e) => {
@@ -10,6 +12,16 @@ const Hero = () => {
     };
     window.addEventListener('mousemove', handleMouseMove);
     return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (menuRef.current && !menuRef.current.contains(e.target)) {
+        setShowHireMenu(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
   const scrollToPortfolio = () => {
@@ -59,14 +71,43 @@ const Hero = () => {
               <ArrowRight className="w-5 h-5 transition-all duration-300" />
             </button>
             
-            <a 
-              href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 transition-all duration-300 backdrop-blur-sm inline-flex items-center"
-            >
-              Hire Me
-            </a>
+            {/* Hire Me with dropdown */}
+            <div className="relative" ref={menuRef}>
+              <button 
+                onClick={() => setShowHireMenu(!showHireMenu)}
+                className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 transition-all duration-300 backdrop-blur-sm inline-flex items-center gap-2"
+              >
+                Hire Me
+                <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${showHireMenu ? 'rotate-180' : ''}`} />
+              </button>
+              
+              {showHireMenu && (
+                <div className="absolute top-full left-0 mt-2 w-72 bg-[#1a0b1f] border border-purple-500/30 rounded-2xl shadow-2xl shadow-purple-500/20 overflow-hidden z-50 animate-fade-in">
+                  <a 
+                    href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors border-b border-purple-500/20"
+                  >
+                    <ExternalLink className="w-5 h-5 text-purple-400" />
+                    <div>
+                      <div className="font-semibold">Hire via Upwork</div>
+                      <div className="text-xs text-gray-400">Top Rated Plus Freelancer</div>
+                    </div>
+                  </a>
+                  <a 
+                    href="mailto:ayesha.mehmood2515@gmail.com"
+                    className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors"
+                  >
+                    <Mail className="w-5 h-5 text-purple-400" />
+                    <div>
+                      <div className="font-semibold">Contact via Email</div>
+                      <div className="text-xs text-gray-400">ayesha.mehmood2515@gmail.com</div>
+                    </div>
+                  </a>
+                </div>
+              )}
+            </div>
           </div>
 
           {/* Stats */}

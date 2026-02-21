@@ -45,13 +45,13 @@ export const aboutData = {
 export const portfolioProjects = [
   {
     id: 1,
-    title: "ByMaximise Style",
+    title: "Promotional Ad",
     category: "Instagram Reel",
-    description: "4.2M views • Viral fashion reel with dynamic transitions and trending sounds",
-    thumbnail: "https://images.unsplash.com/photo-1611162616475-46b635cb6868",
-    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/rhsdy0jf_bymaximise%20style.mp4",
-    tags: ["Fashion", "Viral", "Trending"],
-    views: "4.2M",
+    description: "3.1M views • High-converting promotional advertisement",
+    thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/c1e17oue_promotional%20advertisement.mp4",
+    tags: ["Promo", "Ad", "Marketing"],
+    views: "3.1M",
     isVideo: true
   },
   {
@@ -78,13 +78,13 @@ export const portfolioProjects = [
   },
   {
     id: 4,
-    title: "Promotional Ad",
+    title: "ByMaximise Style",
     category: "Instagram Reel",
-    description: "3.1M views • High-converting promotional advertisement",
-    thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
-    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/c1e17oue_promotional%20advertisement.mp4",
-    tags: ["Promo", "Ad", "Marketing"],
-    views: "3.1M",
+    description: "4.2M views • Viral fashion reel with dynamic transitions and trending sounds",
+    thumbnail: "https://images.unsplash.com/photo-1611162616475-46b635cb6868",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/rhsdy0jf_bymaximise%20style.mp4",
+    tags: ["Fashion", "Viral", "Trending"],
+    views: "4.2M",
     isVideo: true
   },
   {

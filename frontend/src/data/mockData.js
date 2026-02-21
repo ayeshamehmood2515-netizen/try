@@ -89,6 +89,61 @@ export const portfolioProjects = [
   },
   {
     id: 5,
+    title: "Finance Educational",
+    category: "Instagram Reel",
+    description: "1.9M views • Engaging finance tips with clean graphics and captions",
+    thumbnail: "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/l44jbfe5_finance%20educational.mp4",
+    tags: ["Finance", "Educational", "Tips"],
+    views: "1.9M",
+    isVideo: true
+  },
+  {
+    id: 6,
+    title: "Highlight Reel",
+    category: "Instagram Reel",
+    description: "2.3M views • Dynamic highlight compilation with epic transitions",
+    thumbnail: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/33luswbf_highlight%20reel.mp4",
+    tags: ["Highlights", "Dynamic", "Compilation"],
+    views: "2.3M",
+    isVideo: true
+  },
+  {
+    id: 7,
+    title: "Real Estate",
+    category: "Instagram Reel",
+    description: "1.1M views • Stunning property showcase with cinematic shots",
+    thumbnail: "https://images.unsplash.com/photo-1556910103-1c02745aae4d",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/jci6255o_real%20estate.mp4",
+    tags: ["Real Estate", "Property", "Cinematic"],
+    views: "1.1M",
+    isVideo: true
+  },
+  {
+    id: 8,
+    title: "Talking Head",
+    category: "Instagram Reel",
+    description: "890K views • Professional talking head with engaging edits",
+    thumbnail: "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/qb1j6igm_talking%20head.mp4",
+    tags: ["Talking Head", "Professional", "Engaging"],
+    views: "890K",
+    isVideo: true
+  },
+  {
+    id: 9,
+    title: "UGC Ad",
+    category: "Instagram Reel",
+    description: "1.7M views • User-generated content style advertisement",
+    thumbnail: "https://images.unsplash.com/photo-1611162617474-5b21e879e113",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/55330s0l_ugc%20ad.mp4",
+    tags: ["UGC", "Ad", "Authentic"],
+    views: "1.7M",
+    isVideo: true
+  },
+  {
+    id: 10,
     title: "Tech Product Launch",
     category: "YouTube",
     description: "High-energy product reveal with motion graphics and dynamic cuts",
@@ -96,56 +151,6 @@ export const portfolioProjects = [
     videoUrl: "#",
     tags: ["Commercial", "Tech", "Launch"],
     views: "1.2M"
-  },
-  {
-    id: 6,
-    title: "Fitness Transformation",
-    category: "Instagram Reel",
-    description: "890K views • Before/after transformation with motivational editing",
-    thumbnail: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
-    videoUrl: "#",
-    tags: ["Fitness", "Transformation", "Motivational"],
-    views: "890K"
-  },
-  {
-    id: 7,
-    title: "Recipe Tutorial Reel",
-    category: "Instagram Reel",
-    description: "1.1M views • Fast-paced cooking video with satisfying transitions",
-    thumbnail: "https://images.unsplash.com/photo-1556910103-1c02745aae4d",
-    videoUrl: "#",
-    tags: ["Food", "Recipe", "Tutorial"],
-    views: "1.1M"
-  },
-  {
-    id: 8,
-    title: "True Crime Podcast",
-    category: "Podcast",
-    description: "Dramatic storytelling with suspenseful music, b-roll footage, and captions",
-    thumbnail: "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
-    videoUrl: "#",
-    tags: ["True Crime", "Storytelling", "Dramatic"],
-    views: "380K"
-  },
-  {
-    id: 9,
-    title: "Lifestyle Vlog Edit",
-    category: "Instagram Reel",
-    description: "2.1M views • Day-in-my-life aesthetic with smooth transitions and color grade",
-    thumbnail: "https://images.unsplash.com/photo-1611162617474-5b21e879e113",
-    videoUrl: "#",
-    tags: ["Lifestyle", "Aesthetic", "Vlog"],
-    views: "2.1M"
-  },
-  {
-    id: 10,
-    title: "Product Showcase Reel",
-    category: "Instagram Reel",
-    description: "1.7M views • E-commerce product video with dynamic angles and text overlays",
-    thumbnail: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
-    videoUrl: "#",
-    tags: ["Product", "E-commerce", "Marketing"],
-    views: "1.7M"
   }
 ];
 

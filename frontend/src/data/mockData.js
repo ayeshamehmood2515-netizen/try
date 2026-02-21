@@ -144,13 +144,58 @@ export const portfolioProjects = [
   },
   {
     id: 10,
-    title: "Tech Product Launch",
+    title: "Podcast Trailer",
     category: "YouTube",
-    description: "High-energy product reveal with motion graphics and dynamic cuts",
-    thumbnail: "https://images.unsplash.com/photo-1518770660439-4636190af475",
-    videoUrl: "#",
-    tags: ["Commercial", "Tech", "Launch"],
-    views: "1.2M"
+    description: "Cinematic podcast trailer with professional editing and sound design",
+    thumbnail: "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
+    videoUrl: "https://customer-assets.emergentagent.com/job_38405dd0-e3fe-4227-850c-87b10c9252c3/artifacts/15h261cb_podcast%20trailer.mp4",
+    tags: ["Podcast", "Trailer", "Cinematic"],
+    views: "520K",
+    isVideo: true
+  },
+  {
+    id: 11,
+    title: "Gaming Highlights",
+    category: "YouTube",
+    description: "High-energy gaming montage with epic moments and dynamic editing",
+    thumbnail: "https://img.youtube.com/vi/vnDlZpLd_jc/maxresdefault.jpg",
+    videoUrl: "https://www.youtube.com/watch?v=vnDlZpLd_jc",
+    tags: ["Gaming", "Highlights", "Montage"],
+    views: "1.8M",
+    isYouTubeLink: true
+  },
+  {
+    id: 12,
+    title: "Gaming Compilation",
+    category: "YouTube",
+    description: "Best gaming moments compilation with smooth transitions",
+    thumbnail: "https://img.youtube.com/vi/ZRMqlADTJMU/maxresdefault.jpg",
+    videoUrl: "https://youtu.be/ZRMqlADTJMU",
+    tags: ["Gaming", "Compilation", "Best Moments"],
+    views: "950K",
+    isYouTubeLink: true
+  },
+  {
+    id: 13,
+    title: "Educational Content",
+    category: "YouTube",
+    description: "Engaging educational video with clear visuals and informative content",
+    thumbnail: "https://img.youtube.com/vi/vtyMuOxFZvs/maxresdefault.jpg",
+    videoUrl: "https://www.youtube.com/watch?v=vtyMuOxFZvs",
+    tags: ["Educational", "Informative", "Learning"],
+    views: "2.1M",
+    isYouTubeLink: true
+  },
+  {
+    id: 14,
+    title: "Vlog Edit",
+    category: "YouTube",
+    description: "Professional vlog editing with storytelling and aesthetic color grading",
+    thumbnail: "https://img.youtube.com/vi/a_XZRcx5M60/maxresdefault.jpg",
+    videoUrl: "https://www.youtube.com/watch?v=a_XZRcx5M60",
+    tags: ["Vlog", "Lifestyle", "Storytelling"],
+    views: "1.5M",
+    isYouTubeLink: true
   }
 ];
 

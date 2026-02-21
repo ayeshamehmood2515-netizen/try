@@ -142,6 +142,31 @@ const Testimonials = () => {
             </div>
             <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
           </div>
+
+          <div className="group relative stagger-item">
+            <div className="relative h-full p-8 rounded-lg bg-gradient-to-br from-[#1a0b1f] to-[#0f0715] border border-[#d987ff]/20 hover:border-[#d987ff]/50 transition-all duration-300">
+              <Quote className="w-10 h-10 text-[#d987ff]/30 mb-4" />
+              <div className="flex gap-1 mb-4">
+                <Star className="w-5 h-5 fill-[#d987ff] text-[#d987ff]" />
+                <Star className="w-5 h-5 fill-[#d987ff] text-[#d987ff]" />
+                <Star className="w-5 h-5 fill-[#d987ff] text-[#d987ff]" />
+                <Star className="w-5 h-5 fill-[#d987ff] text-[#d987ff]" />
+                <Star className="w-5 h-5 fill-[#d987ff] text-[#d987ff]" />
+              </div>
+              <p className="body-medium text-[#aaa] mb-6 leading-relaxed">"{testimonials[5].text}"</p>
+              <div className="mb-6">
+                <span className="service-button bg-[#151515] border-[#717171] text-xs">{testimonials[5].project}</span>
+              </div>
+              <div className="flex items-center gap-4 pt-6 border-t border-[#d987ff]/10">
+                <img src={testimonials[5].avatar} alt={testimonials[5].name} className="w-12 h-12 rounded-full border-2 border-[#d987ff]/30" />
+                <div>
+                  <h4 className="text-white font-medium">{testimonials[5].name}</h4>
+                  <p className="text-[#aaa] text-sm">{testimonials[5].role}</p>
+                </div>
+              </div>
+            </div>
+            <div className="absolute inset-0 rounded-lg bg-[#d987ff]/20 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500 -z-10"></div>
+          </div>
         </div>
       </div>
     </section>

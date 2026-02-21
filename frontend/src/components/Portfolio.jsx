@@ -1,46 +1,64 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { portfolioProjects } from '../data/mockData';
-import { Play, Eye, TrendingUp, ArrowUpRight, Instagram, Youtube, Volume2, VolumeX } from 'lucide-react';
+import { Play, Eye, TrendingUp, ArrowUpRight, Instagram, Youtube, Volume2, VolumeX, X } from 'lucide-react';
 
-// Video Card Component - loops first 4 seconds, unmutes on click
-const VideoReelCard = ({ project, isLarge = false }) => {
+// Video Card Component
+const VideoReelCard = ({ project, isLarge = false, isActive, isBlurred, onSelect, onDeselect }) => {
   const videoRef = useRef(null);
   const [isMuted, setIsMuted] = useState(true);
 
-  // Loop first 4 seconds
+  // Handle loop for non-active videos (first 4 seconds only)
   useEffect(() => {
     const video = videoRef.current;
     if (!video || !project.isVideo) return;
 
     const handleTimeUpdate = () => {
-      if (video.currentTime >= 4) {
+      // Only loop at 4 seconds if NOT active
+      if (!isActive && video.currentTime >= 4) {
         video.currentTime = 0;
       }
     };
 
     video.addEventListener('timeupdate', handleTimeUpdate);
     return () => video.removeEventListener('timeupdate', handleTimeUpdate);
-  }, [project.isVideo]);
+  }, [project.isVideo, isActive]);
 
-  // Auto-play on mount
+  // Auto-play on mount and handle active state
   useEffect(() => {
     const video = videoRef.current;
     if (video && project.isVideo) {
-      video.play().catch(() => {});
+      if (isActive) {
+        video.currentTime = 0;
+        video.muted = false;
+        setIsMuted(false);
+        video.play().catch(() => {});
+      } else {
+        video.muted = true;
+        setIsMuted(true);
+        video.play().catch(() => {});
+      }
     }
-  }, [project.isVideo]);
+  }, [project.isVideo, isActive]);
 
-  const handleClick = () => {
-    if (videoRef.current && project.isVideo) {
-      setIsMuted(!isMuted);
-      videoRef.current.muted = !isMuted;
+  const handleClick = (e) => {
+    e.stopPropagation();
+    if (isActive) {
+      onDeselect();
+    } else {
+      onSelect(project.id);
     }
   };
 
   if (isLarge) {
     return (
       <div 
-        className="col-span-1 md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl bg-black border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16] md:aspect-auto"
+        className={`col-span-1 md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl bg-black border transition-all duration-500 cursor-pointer aspect-[9/16] md:aspect-auto ${
+          isActive 
+            ? 'border-purple-500 ring-4 ring-purple-500/50 z-50 scale-105' 
+            : isBlurred 
+              ? 'border-white/5 blur-sm opacity-40 scale-95' 
+              : 'border-white/10 hover:border-purple-500/50'
+        }`}
         onClick={handleClick}
       >
         {project.isVideo ? (
@@ -49,7 +67,7 @@ const VideoReelCard = ({ project, isLarge = false }) => {
             src={project.videoUrl}
             className="absolute inset-0 w-full h-full object-cover"
             muted={isMuted}
-            loop
+            loop={isActive}
             playsInline
             autoPlay
           />
@@ -75,9 +93,9 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           </div>
         </div>
 
-        {/* Mute/Unmute indicator */}
+        {/* Mute/Unmute & Close indicator */}
         {project.isVideo && (
-          <div className="absolute top-4 right-4 mt-10 pointer-events-none">
+          <div className="absolute top-4 right-4 mt-10 flex flex-col gap-2 pointer-events-none">
             <div className="p-2 bg-black/60 backdrop-blur-md rounded-full">
               {isMuted ? (
                 <VolumeX className="w-4 h-4 text-white" />
@@ -85,6 +103,11 @@ const VideoReelCard = ({ project, isLarge = false }) => {
                 <Volume2 className="w-4 h-4 text-purple-400" />
               )}
             </div>
+            {isActive && (
+              <div className="p-2 bg-red-500/80 backdrop-blur-md rounded-full pointer-events-auto" onClick={handleClick}>
+                <X className="w-4 h-4 text-white" />
+              </div>
+            )}
           </div>
         )}
 
@@ -97,11 +120,11 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           </div>
         </div>
 
-        {/* Click to unmute hint */}
-        {project.isVideo && isMuted && (
+        {/* Click hint */}
+        {project.isVideo && !isActive && !isBlurred && (
           <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
             <div className="px-4 py-2 bg-black/70 backdrop-blur-sm rounded-full text-white text-sm font-medium">
-              Click to unmute
+              Click to play full video
             </div>
           </div>
         )}
@@ -111,7 +134,13 @@ const VideoReelCard = ({ project, isLarge = false }) => {
 
   return (
     <div 
-      className="group relative overflow-hidden rounded-2xl bg-black border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-[9/16]"
+      className={`group relative overflow-hidden rounded-2xl bg-black border transition-all duration-500 cursor-pointer aspect-[9/16] ${
+        isActive 
+          ? 'border-purple-500 ring-4 ring-purple-500/50 z-50 scale-110' 
+          : isBlurred 
+            ? 'border-white/5 blur-sm opacity-40 scale-95' 
+            : 'border-white/10 hover:border-purple-500/50'
+      }`}
       onClick={handleClick}
     >
       {project.isVideo ? (
@@ -120,7 +149,7 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           src={project.videoUrl}
           className="absolute inset-0 w-full h-full object-cover"
           muted={isMuted}
-          loop
+          loop={isActive}
           playsInline
           autoPlay
         />
@@ -138,15 +167,22 @@ const VideoReelCard = ({ project, isLarge = false }) => {
           <Eye className="w-3 h-3 text-white" />
           <span className="text-white font-bold text-xs">{project.views}</span>
         </div>
-        {project.isVideo && (
-          <div className="p-1.5 bg-black/60 backdrop-blur-md rounded-full">
-            {isMuted ? (
-              <VolumeX className="w-3 h-3 text-white" />
-            ) : (
-              <Volume2 className="w-3 h-3 text-purple-400" />
-            )}
-          </div>
-        )}
+        <div className="flex items-center gap-1">
+          {project.isVideo && (
+            <div className="p-1.5 bg-black/60 backdrop-blur-md rounded-full">
+              {isMuted ? (
+                <VolumeX className="w-3 h-3 text-white" />
+              ) : (
+                <Volume2 className="w-3 h-3 text-purple-400" />
+              )}
+            </div>
+          )}
+          {isActive && (
+            <div className="p-1.5 bg-red-500/80 backdrop-blur-md rounded-full">
+              <X className="w-3 h-3 text-white" />
+            </div>
+          )}
+        </div>
       </div>
 
       <div className="absolute bottom-0 left-0 right-0 p-3 pointer-events-none">
@@ -166,6 +202,22 @@ const VideoReelCard = ({ project, isLarge = false }) => {
 
 const Portfolio = () => {
   const [activeView, setActiveView] = useState('reels');
+  const [activeVideoId, setActiveVideoId] = useState(null);
+
+  const handleSelectVideo = (id) => {
+    setActiveVideoId(id);
+  };
+
+  const handleDeselectVideo = () => {
+    setActiveVideoId(null);
+  };
+
+  // Click outside to deselect
+  const handleContainerClick = (e) => {
+    if (e.target === e.currentTarget) {
+      setActiveVideoId(null);
+    }
+  };
 
   return (
     <section id="portfolio" className="py-32 relative">
@@ -186,7 +238,7 @@ const Portfolio = () => {
         {/* View Toggle */}
         <div className="flex gap-4 mb-12">
           <button
-            onClick={() => setActiveView('reels')}
+            onClick={() => { setActiveView('reels'); setActiveVideoId(null); }}
             className={`group flex items-center gap-3 px-6 py-4 rounded-2xl font-semibold transition-all duration-300 ${
               activeView === 'reels'
                 ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white shadow-lg shadow-purple-500/50'
@@ -203,7 +255,7 @@ const Portfolio = () => {
           </button>
 
           <button
-            onClick={() => setActiveView('youtube')}
+            onClick={() => { setActiveView('youtube'); setActiveVideoId(null); }}
             className={`group flex items-center gap-3 px-6 py-4 rounded-2xl font-semibold transition-all duration-300 ${
               activeView === 'youtube'
                 ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white shadow-lg shadow-purple-500/50'
@@ -222,30 +274,79 @@ const Portfolio = () => {
 
         {/* Reels View - Vertical Grid */}
         {activeView === 'reels' && (
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 animate-fade-in">
-            {/* Reel 1 - Large (Promotional Ad - now first) */}
-            <VideoReelCard project={portfolioProjects[0]} isLarge={true} />
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 animate-fade-in" onClick={handleContainerClick}>
+            {/* Reel 1 - Large (Promotional Ad) */}
+            <VideoReelCard 
+              project={portfolioProjects[0]} 
+              isLarge={true} 
+              isActive={activeVideoId === portfolioProjects[0].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[0].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 2 - Educational */}
-            <VideoReelCard project={portfolioProjects[1]} />
+            <VideoReelCard 
+              project={portfolioProjects[1]} 
+              isActive={activeVideoId === portfolioProjects[1].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[1].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 3 - Faceless */}
-            <VideoReelCard project={portfolioProjects[2]} />
+            <VideoReelCard 
+              project={portfolioProjects[2]} 
+              isActive={activeVideoId === portfolioProjects[2].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[2].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
-            {/* Reel 4 - ByMaximise Style (now 4th) */}
-            <VideoReelCard project={portfolioProjects[3]} />
+            {/* Reel 4 - ByMaximise Style */}
+            <VideoReelCard 
+              project={portfolioProjects[3]} 
+              isActive={activeVideoId === portfolioProjects[3].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[3].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 5 - Fitness */}
-            <VideoReelCard project={portfolioProjects[5]} />
+            <VideoReelCard 
+              project={portfolioProjects[5]} 
+              isActive={activeVideoId === portfolioProjects[5].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[5].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 6 - Recipe */}
-            <VideoReelCard project={portfolioProjects[6]} />
+            <VideoReelCard 
+              project={portfolioProjects[6]} 
+              isActive={activeVideoId === portfolioProjects[6].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[6].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 7 - Lifestyle */}
-            <VideoReelCard project={portfolioProjects[8]} />
+            <VideoReelCard 
+              project={portfolioProjects[8]} 
+              isActive={activeVideoId === portfolioProjects[8].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[8].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
             
             {/* Reel 8 - Product Showcase */}
-            <VideoReelCard project={portfolioProjects[9]} />
+            <VideoReelCard 
+              project={portfolioProjects[9]} 
+              isActive={activeVideoId === portfolioProjects[9].id}
+              isBlurred={activeVideoId !== null && activeVideoId !== portfolioProjects[9].id}
+              onSelect={handleSelectVideo}
+              onDeselect={handleDeselectVideo}
+            />
           </div>
         )}
 

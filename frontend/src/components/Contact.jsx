@@ -40,14 +40,14 @@ const Contact = () => {
                   href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="cta-button large bg-[#d987ff] border-[#d987ff] hover:bg-[#c576ea] hover:border-[#c576ea] group/btn"
+                  className="inline-flex items-center justify-center px-8 py-4 bg-[#d987ff] text-white font-semibold rounded-full hover:bg-[#c576ea] transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30"
                 >
                   Hire Me on Upwork
-                  <ExternalLink className="ml-2 h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
+                  <ExternalLink className="ml-2 h-4 w-4" />
                 </a>
                 <a 
                   href="mailto:ayesha.mehmood2515@gmail.com"
-                  className="cta-button large group/btn"
+                  className="inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-[#d987ff] text-white font-semibold rounded-full hover:bg-[#d987ff]/20 transition-all duration-300"
                 >
                   Send Email
                   <Mail className="ml-2 h-4 w-4" />
@@ -58,7 +58,7 @@ const Contact = () => {
               <div className="mt-8 pt-8 border-t border-[#d987ff]/20">
                 <p className="text-[#aaa] text-sm mb-2">View my full profile:</p>
                 <a 
-                  href={contactData.upworkUrl}
+                  href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#d987ff] hover:text-[#ffd1e7] transition-colors inline-flex items-center gap-2 font-mono text-sm"

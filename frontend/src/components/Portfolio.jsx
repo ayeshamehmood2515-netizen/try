@@ -365,8 +365,8 @@ const Portfolio = () => {
             {/* Featured YouTube Video */}
             <div className="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-video">
               <img 
-                src={portfolioProjects[4].thumbnail} 
-                alt={portfolioProjects[4].title}
+                src={portfolioProjects[9].thumbnail} 
+                alt={portfolioProjects[9].title}
                 className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
@@ -378,17 +378,17 @@ const Portfolio = () => {
                 </span>
                 <div className="flex items-center gap-2 px-4 py-2 bg-black/60 backdrop-blur-md rounded-full">
                   <TrendingUp className="w-4 h-4 text-purple-400 animate-pulse" />
-                  <span className="text-white font-bold text-sm">{portfolioProjects[4].views}</span>
+                  <span className="text-white font-bold text-sm">{portfolioProjects[9].views}</span>
                 </div>
               </div>
 
               <div className="absolute bottom-0 left-0 right-0 p-8">
-                <h3 className="text-3xl font-bold text-white mb-3">{portfolioProjects[4].title}</h3>
-                <p className="text-gray-300 mb-4 text-lg">{portfolioProjects[4].description}</p>
+                <h3 className="text-3xl font-bold text-white mb-3">{portfolioProjects[9].title}</h3>
+                <p className="text-gray-300 mb-4 text-lg">{portfolioProjects[9].description}</p>
                 <div className="flex gap-3">
-                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[4].tags[0]}</span>
-                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[4].tags[1]}</span>
-                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[4].tags[2]}</span>
+                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[9].tags[0]}</span>
+                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[9].tags[1]}</span>
+                  <span className="text-sm text-white/80 px-3 py-1.5 bg-white/10 rounded-full backdrop-blur-sm">{portfolioProjects[9].tags[2]}</span>
                 </div>
               </div>
 

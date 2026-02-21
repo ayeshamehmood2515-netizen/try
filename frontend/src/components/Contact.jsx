@@ -1,8 +1,21 @@
-import React from 'react';
-import { ArrowRight, ExternalLink, Mail } from 'lucide-react';
+import React, { useState, useRef, useEffect } from 'react';
+import { ArrowRight, ExternalLink, Mail, ChevronDown } from 'lucide-react';
 import { contactData } from '../data/mockData';
 
 const Contact = () => {
+  const [showHireMenu, setShowHireMenu] = useState(false);
+  const menuRef = useRef(null);
+
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (menuRef.current && !menuRef.current.contains(e.target)) {
+        setShowHireMenu(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
   return (
     <section className="py-24 bg-[#0f0715] relative overflow-hidden scroll-animate">
       {/* Background decoration */}
@@ -34,24 +47,44 @@ const Contact = () => {
                 {contactData.ctaDescription}
               </p>
 
-              {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a 
-                  href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-8 py-4 bg-[#d987ff] text-white font-semibold rounded-full hover:bg-[#c576ea] transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30"
-                >
-                  Hire Me on Upwork
-                  <ExternalLink className="ml-2 h-4 w-4" />
-                </a>
-                <a 
-                  href="mailto:ayesha.mehmood2515@gmail.com"
-                  className="inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-[#d987ff] text-white font-semibold rounded-full hover:bg-[#d987ff]/20 transition-all duration-300"
-                >
-                  Send Email
-                  <Mail className="ml-2 h-4 w-4" />
-                </a>
+              {/* CTA Button with Dropdown */}
+              <div className="flex justify-center">
+                <div className="relative" ref={menuRef}>
+                  <button 
+                    onClick={() => setShowHireMenu(!showHireMenu)}
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#d987ff] text-white font-semibold rounded-full hover:bg-[#c576ea] transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30"
+                  >
+                    Hire Me
+                    <ChevronDown className={`w-5 h-5 transition-transform duration-300 ${showHireMenu ? 'rotate-180' : ''}`} />
+                  </button>
+                  
+                  {showHireMenu && (
+                    <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-72 bg-[#1a0b1f] border border-purple-500/30 rounded-2xl shadow-2xl shadow-purple-500/20 overflow-hidden z-50 animate-fade-in">
+                      <a 
+                        href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors border-b border-purple-500/20"
+                      >
+                        <ExternalLink className="w-5 h-5 text-purple-400" />
+                        <div>
+                          <div className="font-semibold">Hire via Upwork</div>
+                          <div className="text-xs text-gray-400">Top Rated Plus Freelancer</div>
+                        </div>
+                      </a>
+                      <a 
+                        href="mailto:ayesha.mehmood2515@gmail.com"
+                        className="flex items-center gap-3 px-5 py-4 text-white hover:bg-purple-500/20 transition-colors"
+                      >
+                        <Mail className="w-5 h-5 text-purple-400" />
+                        <div>
+                          <div className="font-semibold">Contact via Email</div>
+                          <div className="text-xs text-gray-400">ayesha.mehmood2515@gmail.com</div>
+                        </div>
+                      </a>
+                    </div>
+                  )}
+                </div>
               </div>
 
               {/* Upwork link */}
@@ -68,9 +101,6 @@ const Contact = () => {
                 </a>
               </div>
             </div>
-
-            {/* Glow effect */}
-            <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-[#d987ff] to-[#ff84e4] opacity-0 group-hover:opacity-30 blur-2xl transition-opacity duration-500 -z-10"></div>
           </div>
         </div>
       </div>

@@ -132,7 +132,7 @@ const Hero = () => {
           </div>
 
           {/* Stats */}
-          <div className="mt-20 grid grid-cols-3 gap-8 max-w-3xl animate-fade-in delay-300">
+          <div className={`mt-20 grid grid-cols-3 gap-8 max-w-3xl animate-fade-in delay-300 transition-all duration-300 ${showHireMenu ? 'transform translate-y-32 opacity-50' : ''}`}>
             <div className="text-center">
               <div className="text-4xl font-bold text-white mb-2">1000+</div>
               <div className="text-sm text-gray-500 uppercase tracking-wider">Viral Reels</div>

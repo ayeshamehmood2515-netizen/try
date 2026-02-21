@@ -59,12 +59,14 @@ const Hero = () => {
               <ArrowRight className="w-5 h-5 transition-all duration-300" />
             </button>
             
-            <button 
-              onClick={() => window.open('https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6', '_blank')}
-              className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 transition-all duration-300 backdrop-blur-sm"
+            <a 
+              href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 transition-all duration-300 backdrop-blur-sm inline-flex items-center"
             >
               Hire Me
-            </button>
+            </a>
           </div>
 
           {/* Stats */}

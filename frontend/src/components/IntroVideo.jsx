@@ -63,11 +63,6 @@ const IntroVideo = () => {
             {/* Glow effect */}
             <div className="absolute inset-0 rounded-lg bg-gradient-to-r from-[#d987ff] to-[#ff84e4] opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-500 -z-10"></div>
           </div>
-
-          {/* Note */}
-          <p className="text-center text-[#717171] text-sm mt-6">
-            Replace this placeholder with your actual introduction video URL
-          </p>
         </div>
       </div>
     </section>

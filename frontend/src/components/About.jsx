@@ -52,7 +52,7 @@ const About = () => {
               Turning Ideas Into <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">Viral Moments</span>
             </h2>
             <p className="text-xl text-gray-400 leading-relaxed max-w-3xl mx-auto">
-              I'm Mustafa Mehmood—a content creator and video editor who specializes in making content that stops the scroll and keeps people watching.
+              I'm Ayesha Mehmood—a content creator and video editor who specializes in making content that stops the scroll and keeps people watching.
             </p>
           </div>
 

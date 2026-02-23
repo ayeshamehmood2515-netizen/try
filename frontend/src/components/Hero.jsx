@@ -65,7 +65,7 @@ const Hero = () => {
           {/* Main heading */}
           <div className="space-y-6 mb-12">
             <h1 className="text-7xl md:text-8xl lg:text-9xl font-black tracking-tight animate-slide-up">
-              <span className="block text-white">MUSTAFA</span>
+              <span className="block text-white">AYESHA</span>
               <span className="block bg-gradient-to-r from-purple-400 via-pink-400 to-purple-400 bg-clip-text text-transparent animate-gradient">MEHMOOD</span>
             </h1>
             

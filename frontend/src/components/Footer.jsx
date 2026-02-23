@@ -11,7 +11,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold bg-gradient-to-r from-[#d987ff] to-[#ff84e4] bg-clip-text text-transparent mb-4">
-              Mustafa Mehmood
+              Ayesha Mehmood
             </h3>
             <p className="text-[#ddd] text-sm drop-shadow-md">
               Creating premium edits that go viral
@@ -87,7 +87,7 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-[#d987ff]/10 text-center">
           <p className="text-[#bbb] text-sm drop-shadow-md">
-            © {currentYear} Mustafa Mehmood. All rights reserved.
+            © {currentYear} Ayesha Mehmood. All rights reserved.
           </p>
         </div>
       </div>

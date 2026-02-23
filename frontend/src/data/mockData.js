@@ -1,7 +1,7 @@
 // Mock data for AMStudios Portfolio
 
 export const heroData = {
-  title: "Mustafa Mehmood",
+  title: "Ayesha Mehmood",
   tagline: "Premium Reels & Video Editor",
   subtitle: "Turning Raw Footage Into Viral Content That Captivates Millions",
   ctaText: "Explore My Reels",
@@ -9,7 +9,7 @@ export const heroData = {
 };
 
 export const aboutData = {
-  name: "Mustafa Mehmood",
+  name: "Ayesha Mehmood",
   title: "Social Media Content Specialist & Video Editor",
   description: "Specializing in viral reels, engaging podcasts, and YouTube content that converts. I've helped creators and brands grow their audience through strategic editing that captures attention in the first 3 seconds and keeps viewers hooked till the end.",
   journey: [

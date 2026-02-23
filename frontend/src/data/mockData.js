@@ -206,7 +206,7 @@ export const testimonials = [
     role: "Content Creator",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=James",
     rating: 5,
-    text: "It was amazing to work with Mustafa; he communicated everything so clearly and made sure that what he delivered was perfect. I can't recommend him enough!",
+    text: "It was amazing to work with Ayesha; she communicated everything so clearly and made sure that what she delivered was perfect. I can't recommend her enough!",
     project: "Video Editing"
   },
   {
@@ -215,7 +215,7 @@ export const testimonials = [
     role: "YouTube Channel Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
     rating: 5,
-    text: "Mustafa has been absolutely phenomenal! His work on the videos, shorts, and thumbnails has exceeded expectations across the board. He brings creativity, precision, and a strong sense of visual storytelling to every piece he touches. The thumbnails are eye-catching and on-brand, the shorts are engaging and well-paced, and the full videos are polished and professional. His attention to detail and responsiveness make him a joy to collaborate with. Highly recommend him for any content creation needs!",
+    text: "Ayesha has been absolutely phenomenal! Her work on the videos, shorts, and thumbnails has exceeded expectations across the board. She brings creativity, precision, and a strong sense of visual storytelling to every piece she touches. The thumbnails are eye-catching and on-brand, the shorts are engaging and well-paced, and the full videos are polished and professional. Her attention to detail and responsiveness make her a joy to collaborate with. Highly recommend her for any content creation needs!",
     project: "Videos, Shorts & Thumbnails"
   },
   {
@@ -224,7 +224,7 @@ export const testimonials = [
     role: "Business Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
     rating: 5,
-    text: "I'm really glad I got to work with Mustafa. He's always been available to adjust the schedule when I needed, and the quality of his work has been impeccable. He's open to feedback and never hesitated to make adjustments when asked. We've also built a nice connection along the way, which made the experience even better. Even on a weekend, when I asked for something a bit faster, he delivered without any issue. It's been a great experience overall!",
+    text: "I'm really glad I got to work with Ayesha. She's always been available to adjust the schedule when I needed, and the quality of her work has been impeccable. She's open to feedback and never hesitated to make adjustments when asked. We've also built a nice connection along the way, which made the experience even better. Even on a weekend, when I asked for something a bit faster, she delivered without any issue. It's been a great experience overall!",
     project: "Ongoing Content"
   },
   {
@@ -233,7 +233,7 @@ export const testimonials = [
     role: "Kids Channel Creator",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
     rating: 5,
-    text: "Mustafa is an absolute gem to work with! From the very beginning, he impressed me with his professionalism, kindness, and incredible talent. He even went above and beyond by offering a free sample to showcase his skills—and I was sold instantly! I hired him to create multiple kids' videos and shorts, and he delivered each one with creativity, precision, and heart. He truly understood my vision and brought it to life beautifully. His attention to detail and ability to capture exactly what I needed was nothing short of exceptional. If you're looking for someone who's not only skilled but also a joy to collaborate with, Mustafa is your go-to. I highly recommend him and will absolutely be working with him again!",
+    text: "Ayesha is an absolute gem to work with! From the very beginning, she impressed me with her professionalism, kindness, and incredible talent. She even went above and beyond by offering a free sample to showcase her skills—and I was sold instantly! I hired her to create multiple kids' videos and shorts, and she delivered each one with creativity, precision, and heart. She truly understood my vision and brought it to life beautifully. Her attention to detail and ability to capture exactly what I needed was nothing short of exceptional. If you're looking for someone who's not only skilled but also a joy to collaborate with, Ayesha is your go-to. I highly recommend her and will absolutely be working with her again!",
     project: "Kids Videos & Shorts"
   },
   {
@@ -251,7 +251,7 @@ export const testimonials = [
     role: "Brand Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emma",
     rating: 5,
-    text: "Working with Mustafa has been an absolute pleasure. He was always quick to respond, incredibly friendly, kind, and professional. Beyond his technical skills, he was also a genuinely great person to work with. He consistently delivered high-quality work and often provided multiple versions to choose from, all at an impressive level of excellence. I would gladly collaborate with him again at any time and can wholeheartedly recommend his work to anyone.",
+    text: "Working with Ayesha has been an absolute pleasure. She was always quick to respond, incredibly friendly, kind, and professional. Beyond her technical skills, she was also a genuinely great person to work with. She consistently delivered high-quality work and often provided multiple versions to choose from, all at an impressive level of excellence. I would gladly collaborate with her again at any time and can wholeheartedly recommend her work to anyone.",
     project: "Brand Content"
   }
 ];

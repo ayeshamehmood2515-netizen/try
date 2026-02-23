@@ -22,38 +22,28 @@ const Services = () => {
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-          {/* Instagram Reels - Large */}
+          {/* Instagram Reels */}
           <div
             onMouseEnter={() => setHoveredId(1)}
             onMouseLeave={() => setHoveredId(null)}
-            className="md:col-span-2 md:row-span-2 group relative"
+            className="group relative"
           >
-            <div className={`h-full p-8 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer ${hoveredId === 1 ? 'scale-[1.02]' : ''}`}>
+            <div className={`h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer ${hoveredId === 1 ? 'scale-[1.02]' : ''}`}>
               <div className="absolute top-4 right-4">
                 <div className="px-3 py-1 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center gap-1.5">
                   <Sparkles className="w-3 h-3 text-white" />
                   <span className="text-xs font-bold text-white">POPULAR</span>
                 </div>
               </div>
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-pink-500 to-purple-500 flex items-center justify-center mb-6">
-                <Instagram className="w-8 h-8 text-white" />
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-500 to-purple-500 flex items-center justify-center mb-4">
+                <Instagram className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Instagram Reels</h3>
-              <p className="text-sm font-semibold text-purple-400 mb-4">Stop the scroll, start the views</p>
-              <p className="text-base text-gray-400 mb-6">Viral-ready reels with trending sounds and hook-driven editing.</p>
-              <div className="space-y-2">
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Basic & advanced reels</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Hook strategy & pacing</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Caption animations</span>
-                </div>
+              <h3 className="text-xl font-bold text-white mb-2">Instagram Reels</h3>
+              <p className="text-sm text-purple-400 mb-3">Stop the scroll</p>
+              <div className="flex flex-wrap gap-1.5 mt-3">
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Hooks</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Captions</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Viral</span>
               </div>
             </div>
           </div>

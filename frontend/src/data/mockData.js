@@ -301,7 +301,7 @@ export const services = [
 
 export const contactData = {
   upworkUrl: "https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6",
-  email: "mustafa.mehmood2515@gmail.com",
+  email: "ayesha.mehmood2515@gmail.com",
   ctaTitle: "Ready to Go Viral?",
   ctaDescription: "Let's create content that doesn't just get views—it gets results. Whether you need viral reels, engaging podcasts, or YouTube videos that convert, I'm here to make it happen.",
   availability: "Taking New Clients"

@@ -1,10 +1,10 @@
-# Ayesha Mehmood - Premium Video Editing Portfolio Landing Page
+# Mustafa Mehmood - Premium Video Editing Portfolio Landing Page
 
 ## Original Problem Statement
-Build a premium portfolio landing page for Ayesha Mehmood, a video editor specializing in social media reel creation, podcast editing, and YouTube video editing. The site should feature a modern "bento box" layout, sophisticated animations, better visual hierarchy, and a clean, spacious feel.
+Build a premium portfolio landing page for Mustafa Mehmood, a video editor specializing in social media reel creation, podcast editing, and YouTube video editing. The site should feature a modern "bento box" layout, sophisticated animations, better visual hierarchy, and a clean, spacious feel.
 
-**Client:** Ayesha Mehmood  
-**Email:** ayesha.mehmood2515@gmail.com  
+**Client:** Mustafa Mehmood  
+**Email:** mustafa.mehmood2515@gmail.com  
 **Upwork Profile:** https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6  
 **Portfolio Drive:** https://drive.google.com/drive/folders/1v_esWq6zKQ_8syS3csyAMeHyOWS1Z0fG?usp=sharing  
 **Branding:** Name-based (not logo), gradient typography  
@@ -113,7 +113,7 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 - Premium card with gradient border and glow effects
 
 **8. Footer** (`/app/frontend/src/components/Footer.jsx`)
-- "Ayesha Mehmood" branding display
+- "Mustafa Mehmood" branding display
 - Quick links (Portfolio, About, Services, Upwork Profile)
 - Social media icons (Instagram, Twitter, LinkedIn, YouTube)
 - Copyright notice with current year

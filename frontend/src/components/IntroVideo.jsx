@@ -51,10 +51,10 @@ const IntroVideo = () => {
                 {/* Video title overlay */}
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <h3 className="text-white text-xl font-medium">
-                    Why Choose AMStudios?
+                    Introduction Video
                   </h3>
                   <p className="text-[#aaa] text-sm mt-1">
-                    3:45 • Introduction & Process Overview
+                    Coming Soon
                   </p>
                 </div>
               </div>

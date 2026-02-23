@@ -362,19 +362,38 @@ const Portfolio = () => {
         {/* YouTube View - Horizontal Grid */}
         {activeView === 'youtube' && (
           <div className="space-y-8 animate-fade-in">
-            {/* Featured YouTube Video */}
-            <div className="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-purple-500/50 transition-all duration-500 cursor-pointer aspect-video">
-              <img 
-                src={portfolioProjects[9].thumbnail} 
-                alt={portfolioProjects[9].title}
-                className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+            {/* Featured YouTube Video - Podcast Trailer (Self-hosted) */}
+            <div 
+              className={`group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border transition-all duration-500 cursor-pointer aspect-video ${
+                activeVideoId === 10 
+                  ? 'border-purple-500 ring-4 ring-purple-500/50 z-50' 
+                  : activeVideoId !== null 
+                    ? 'border-white/5 blur-sm opacity-40' 
+                    : 'border-white/10 hover:border-purple-500/50'
+              }`}
+              onClick={() => activeVideoId === 10 ? setActiveVideoId(null) : setActiveVideoId(10)}
+            >
+              {activeVideoId === 10 ? (
+                <video 
+                  src={portfolioProjects[9].videoUrl}
+                  className="absolute inset-0 w-full h-full object-cover"
+                  autoPlay
+                  controls
+                  playsInline
+                />
+              ) : (
+                <img 
+                  src={portfolioProjects[9].thumbnail} 
+                  alt={portfolioProjects[9].title}
+                  className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
+                />
+              )}
+              <div className={`absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent ${activeVideoId === 10 ? 'opacity-0' : ''}`} />
               
-              <div className="absolute top-6 left-6 right-6 flex items-start justify-between">
-                <span className="px-4 py-2 bg-red-600 text-white text-sm font-bold rounded-full flex items-center gap-2">
-                  <Youtube className="w-4 h-4" />
-                  YOUTUBE
+              <div className={`absolute top-6 left-6 right-6 flex items-start justify-between ${activeVideoId === 10 ? 'opacity-0' : ''}`}>
+                <span className="px-4 py-2 bg-purple-600 text-white text-sm font-bold rounded-full flex items-center gap-2">
+                  <Play className="w-4 h-4" />
+                  PODCAST TRAILER
                 </span>
                 <div className="flex items-center gap-2 px-4 py-2 bg-black/60 backdrop-blur-md rounded-full">
                   <TrendingUp className="w-4 h-4 text-purple-400 animate-pulse" />
@@ -382,7 +401,7 @@ const Portfolio = () => {
                 </div>
               </div>
 
-              <div className="absolute bottom-0 left-0 right-0 p-8">
+              <div className={`absolute bottom-0 left-0 right-0 p-8 ${activeVideoId === 10 ? 'opacity-0' : ''}`}>
                 <h3 className="text-3xl font-bold text-white mb-3">{portfolioProjects[9].title}</h3>
                 <p className="text-gray-300 mb-4 text-lg">{portfolioProjects[9].description}</p>
                 <div className="flex gap-3">
@@ -392,11 +411,176 @@ const Portfolio = () => {
                 </div>
               </div>
 
-              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
-                <div className="w-24 h-24 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
-                  <Play className="w-10 h-10 text-black fill-black ml-1" />
+              {activeVideoId !== 10 && (
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
+                  <div className="w-24 h-24 rounded-full bg-white/95 backdrop-blur-sm flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
+                    <Play className="w-10 h-10 text-black fill-black ml-1" />
+                  </div>
                 </div>
-              </div>
+              )}
+            </div>
+
+            {/* YouTube Links Grid - 4 videos */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Gaming Video 1 */}
+              <a 
+                href="https://www.youtube.com/watch?v=vnDlZpLd_jc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br from-red-900/20 to-orange-900/20 border border-white/10 hover:border-red-500/50 transition-all duration-500 cursor-pointer aspect-video ${
+                  activeVideoId !== null ? 'blur-sm opacity-40' : ''
+                }`}
+                data-testid="youtube-gaming-1"
+              >
+                <img 
+                  src="https://img.youtube.com/vi/vnDlZpLd_jc/maxresdefault.jpg"
+                  alt="Gaming Highlights"
+                  className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+                
+                <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+                  <span className="px-3 py-1.5 bg-red-600 text-white text-xs font-bold rounded-full flex items-center gap-1.5">
+                    <Youtube className="w-3.5 h-3.5" />
+                    GAMING
+                  </span>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
+                    <TrendingUp className="w-3.5 h-3.5 text-red-400 animate-pulse" />
+                    <span className="text-white font-bold text-xs">1.8M</span>
+                  </div>
+                </div>
+
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="text-xl font-bold text-white mb-2">Gaming Highlights</h3>
+                  <p className="text-sm text-gray-300">High-energy gaming montage with epic moments</p>
+                </div>
+
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
+                  <div className="w-16 h-16 rounded-full bg-red-600 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
+                    <Play className="w-7 h-7 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+              </a>
+
+              {/* Gaming Video 2 */}
+              <a 
+                href="https://youtu.be/ZRMqlADTJMU"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br from-red-900/20 to-orange-900/20 border border-white/10 hover:border-red-500/50 transition-all duration-500 cursor-pointer aspect-video ${
+                  activeVideoId !== null ? 'blur-sm opacity-40' : ''
+                }`}
+                data-testid="youtube-gaming-2"
+              >
+                <img 
+                  src="https://img.youtube.com/vi/ZRMqlADTJMU/maxresdefault.jpg"
+                  alt="Gaming Compilation"
+                  className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+                
+                <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+                  <span className="px-3 py-1.5 bg-red-600 text-white text-xs font-bold rounded-full flex items-center gap-1.5">
+                    <Youtube className="w-3.5 h-3.5" />
+                    GAMING
+                  </span>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
+                    <TrendingUp className="w-3.5 h-3.5 text-red-400 animate-pulse" />
+                    <span className="text-white font-bold text-xs">950K</span>
+                  </div>
+                </div>
+
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="text-xl font-bold text-white mb-2">Gaming Compilation</h3>
+                  <p className="text-sm text-gray-300">Best gaming moments with smooth transitions</p>
+                </div>
+
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
+                  <div className="w-16 h-16 rounded-full bg-red-600 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
+                    <Play className="w-7 h-7 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+              </a>
+
+              {/* Educational Video */}
+              <a 
+                href="https://www.youtube.com/watch?v=vtyMuOxFZvs"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border border-white/10 hover:border-blue-500/50 transition-all duration-500 cursor-pointer aspect-video ${
+                  activeVideoId !== null ? 'blur-sm opacity-40' : ''
+                }`}
+                data-testid="youtube-educational"
+              >
+                <img 
+                  src="https://img.youtube.com/vi/vtyMuOxFZvs/maxresdefault.jpg"
+                  alt="Educational Content"
+                  className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+                
+                <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+                  <span className="px-3 py-1.5 bg-blue-600 text-white text-xs font-bold rounded-full flex items-center gap-1.5">
+                    <Youtube className="w-3.5 h-3.5" />
+                    EDUCATIONAL
+                  </span>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
+                    <TrendingUp className="w-3.5 h-3.5 text-blue-400 animate-pulse" />
+                    <span className="text-white font-bold text-xs">2.1M</span>
+                  </div>
+                </div>
+
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="text-xl font-bold text-white mb-2">Educational Content</h3>
+                  <p className="text-sm text-gray-300">Engaging educational video with clear visuals</p>
+                </div>
+
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
+                  <div className="w-16 h-16 rounded-full bg-blue-600 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
+                    <Play className="w-7 h-7 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+              </a>
+
+              {/* Vlog Video */}
+              <a 
+                href="https://www.youtube.com/watch?v=a_XZRcx5M60"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br from-green-900/20 to-teal-900/20 border border-white/10 hover:border-green-500/50 transition-all duration-500 cursor-pointer aspect-video ${
+                  activeVideoId !== null ? 'blur-sm opacity-40' : ''
+                }`}
+                data-testid="youtube-vlog"
+              >
+                <img 
+                  src="https://img.youtube.com/vi/a_XZRcx5M60/maxresdefault.jpg"
+                  alt="Vlog Edit"
+                  className="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+                
+                <div className="absolute top-4 left-4 right-4 flex items-start justify-between">
+                  <span className="px-3 py-1.5 bg-green-600 text-white text-xs font-bold rounded-full flex items-center gap-1.5">
+                    <Youtube className="w-3.5 h-3.5" />
+                    VLOG
+                  </span>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 bg-black/60 backdrop-blur-md rounded-full">
+                    <TrendingUp className="w-3.5 h-3.5 text-green-400 animate-pulse" />
+                    <span className="text-white font-bold text-xs">1.5M</span>
+                  </div>
+                </div>
+
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="text-xl font-bold text-white mb-2">Vlog Edit</h3>
+                  <p className="text-sm text-gray-300">Professional vlog with storytelling & color grading</p>
+                </div>
+
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20">
+                  <div className="w-16 h-16 rounded-full bg-green-600 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 shadow-2xl">
+                    <Play className="w-7 h-7 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+              </a>
             </div>
           </div>
         )}

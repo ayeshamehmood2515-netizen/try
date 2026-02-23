@@ -36,21 +36,16 @@ const IntroVideo = () => {
                 />
 
                 {/* Overlay gradient */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20"></div>
 
-                {/* Play button overlay */}
+                {/* Video Coming Soon text */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <button
-                    onClick={handlePlayPause}
-                    className="group/play w-24 h-24 rounded-full bg-[#d987ff] hover:bg-[#ff84e4] transition-all duration-300 flex items-center justify-center shadow-2xl hover:scale-110 transform"
-                    aria-label="Play video"
-                  >
-                    {isPlaying ? (
-                      <Pause className="w-10 h-10 text-white ml-0" />
-                    ) : (
-                      <Play className="w-10 h-10 text-white ml-1" />
-                    )}
-                  </button>
+                  <div className="text-center">
+                    <p className="text-3xl md:text-5xl font-bold text-white mb-4 tracking-wider">
+                      VIDEO COMING SOON
+                    </p>
+                    <p className="text-lg text-gray-300">Stay tuned for the intro video</p>
+                  </div>
                 </div>
 
                 {/* Video title overlay */}

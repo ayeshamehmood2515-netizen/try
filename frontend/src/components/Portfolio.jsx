@@ -267,7 +267,7 @@ const Portfolio = () => {
             <div className={`px-2 py-1 rounded-full text-xs font-bold ${
               activeView === 'youtube' ? 'bg-white/20' : 'bg-white/10'
             }`}>
-              1
+              5
             </div>
           </button>
         </div>

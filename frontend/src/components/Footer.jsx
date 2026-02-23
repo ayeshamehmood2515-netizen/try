@@ -39,12 +39,10 @@ const Footer = () => {
               </li>
               <li>
                 <a 
-                  href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
+                  href="mailto:ayesha.mehmood2515@gmail.com"
                   className="nav-link text-[#ddd] hover:text-[#ffd1e7]"
                 >
-                  Upwork Profile
+                  Contact
                 </a>
               </li>
             </ul>

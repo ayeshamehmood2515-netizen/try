@@ -76,28 +76,18 @@ const Services = () => {
             </div>
           </div>
 
-          {/* Podcast - Large */}
-          <div onMouseEnter={() => setHoveredId(3)} onMouseLeave={() => setHoveredId(null)} className="md:col-span-2 md:row-span-2 group relative">
-            <div className="h-full p-8 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-blue-500/50 transition-all duration-500 cursor-pointer">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center mb-6">
-                <Mic className="w-8 h-8 text-white" />
+          {/* Podcast */}
+          <div onMouseEnter={() => setHoveredId(3)} onMouseLeave={() => setHoveredId(null)} className="group relative">
+            <div className="h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-blue-500/50 transition-all duration-500 cursor-pointer">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center mb-4">
+                <Mic className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Podcast Editing</h3>
-              <p className="text-sm font-semibold text-purple-400 mb-4">Professional sound, premium look</p>
-              <p className="text-base text-gray-400 mb-6">Full production with multi-cam and audio mastering.</p>
-              <div className="space-y-2">
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Multi-cam sync</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Audio enhancement</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-gray-300">
-                  <Check className="w-4 h-4 text-green-400" />
-                  <span>Cinematic trailer</span>
-                </div>
+              <h3 className="text-xl font-bold text-white mb-2">Podcast Editing</h3>
+              <p className="text-sm text-purple-400 mb-3">Professional sound</p>
+              <div className="flex flex-wrap gap-1.5 mt-3">
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Multi-cam</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Audio</span>
+                <span className="text-xs px-2 py-1 bg-white/10 rounded-full text-gray-300">Trailers</span>
               </div>
             </div>
           </div>
@@ -169,9 +159,7 @@ const Services = () => {
               <h3 className="text-3xl font-bold text-white mb-4">Not sure what you need?</h3>
               <p className="text-lg text-gray-300 mb-8">Let's chat about your content goals.</p>
               <a 
-                href="https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:ayesha.mehmood2515@gmail.com"
                 className="inline-block px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-2xl hover:shadow-2xl hover:shadow-purple-500/30 transition-all duration-300"
               >
                 Message Me

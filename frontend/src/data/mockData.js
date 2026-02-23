@@ -251,7 +251,7 @@ export const testimonials = [
     role: "Brand Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emma",
     rating: 5,
-    text: "Working with Ayesha has been an absolute pleasure. She was always quick to respond, incredibly friendly, kind, and professional. Beyond her technical skills, she was also a genuinely great person to work with. She consistently delivered high-quality work and often provided multiple versions to choose from, all at an impressive level of excellence. I would gladly collaborate with her again at any time and can wholeheartedly recommend her work to anyone.",
+    text: "Working with Mustafa has been an absolute pleasure. He was always quick to respond, incredibly friendly, kind, and professional. Beyond his technical skills, he was also a genuinely great person to work with. He consistently delivered high-quality work and often provided multiple versions to choose from, all at an impressive level of excellence. I would gladly collaborate with him again at any time and can wholeheartedly recommend his work to anyone.",
     project: "Brand Content"
   }
 ];
@@ -301,7 +301,7 @@ export const services = [
 
 export const contactData = {
   upworkUrl: "https://www.upwork.com/freelancers/~013ce3bb4f3ee67df6",
-  email: "ayesha.mehmood2515@gmail.com",
+  email: "mustafa.mehmood2515@gmail.com",
   ctaTitle: "Ready to Go Viral?",
   ctaDescription: "Let's create content that doesn't just get views—it gets results. Whether you need viral reels, engaging podcasts, or YouTube videos that convert, I'm here to make it happen.",
   availability: "Taking New Clients"

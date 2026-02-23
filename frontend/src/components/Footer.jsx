@@ -11,7 +11,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold bg-gradient-to-r from-[#d987ff] to-[#ff84e4] bg-clip-text text-transparent mb-4">
-              Ayesha Mehmood
+              Mustafa Mehmood
             </h3>
             <p className="text-[#ddd] text-sm drop-shadow-md">
               Creating premium edits that go viral

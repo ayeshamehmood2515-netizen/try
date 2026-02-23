@@ -176,27 +176,21 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 
 ### P0 - High Priority (Content Integration)
 1. **Replace placeholder intro video** - Add actual introduction video URL in `IntroVideo.jsx`
-2. **Add real video project URLs** - Replace "#" placeholders in `mockData.js` with actual video links (YouTube, Vimeo, etc.)
-3. **Update portfolio thumbnails** - Replace with actual project thumbnails/screenshots
-4. **Update social media links** - Add real Instagram, Twitter, LinkedIn, YouTube URLs in `Footer.jsx`
-5. **Verify email address** - Confirm correct email in `contactData` (`mockData.js`)
+2. **Update social media links** - Add real Instagram, Twitter, LinkedIn, YouTube URLs in `Footer.jsx`
 
 ### P1 - Medium Priority (Enhancement)
-6. **Add video modal/player** - Implement lightbox or embedded player for portfolio videos
-7. **Testimonial carousel** - Add Swiper.js slider for better testimonial presentation
-8. **Portfolio project detail pages** - Create individual project case studies
-9. **Contact form** - Build functional contact form (alternative to email link)
-10. **Loading animations** - Add skeleton loaders for images
-11. **Optimize images** - Compress and convert to WebP format
-12. **Add meta tags** - SEO optimization (title, description, OG tags)
+3. **Portfolio project detail pages** - Create individual project case studies
+4. **Contact form** - Build functional contact form (alternative to email link)
+5. **Loading animations** - Add skeleton loaders for images
+6. **Optimize images** - Compress and convert to WebP format
+7. **Add meta tags** - SEO optimization (title, description, OG tags)
 
 ### P2 - Low Priority (Nice to Have)
-13. **Analytics integration** - Google Analytics or similar
-14. **Smooth scroll library** - Enhance scroll behavior
-15. **Micro-interactions** - Additional hover effects and animations
-16. **Dark/Light mode toggle** (if desired beyond dark theme)
-17. **Blog section** - For video editing tips and insights
-18. **Client logo showcase** - Display notable client brands
+8. **Analytics integration** - Google Analytics or similar
+9. **Smooth scroll library** - Enhance scroll behavior
+10. **Micro-interactions** - Additional hover effects and animations
+11. **Blog section** - For video editing tips and insights
+12. **Client logo showcase** - Display notable client brands
 
 ## Technical Notes
 - Babel plugin issue with nested `.map()` functions on imported data has been a recurring issue - workaround is to hardcode elements or use direct array access

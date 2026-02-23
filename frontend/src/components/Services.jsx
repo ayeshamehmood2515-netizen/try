@@ -119,25 +119,25 @@ const Services = () => {
 
           <div className="group relative">
             <div className="h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-violet-500/50 transition-all duration-500 cursor-pointer">
-              <div className="text-4xl mb-3">🎬</div>
-              <h3 className="text-xl font-bold text-white mb-2">Video Podcasts</h3>
-              <p className="text-sm text-gray-400">Visual podcast production</p>
+              <div className="text-4xl mb-3">📺</div>
+              <h3 className="text-xl font-bold text-white mb-2">Promotional Ads</h3>
+              <p className="text-sm text-gray-400">High-converting ad content</p>
             </div>
           </div>
 
           <div className="group relative">
             <div className="h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-yellow-500/50 transition-all duration-500 cursor-pointer">
-              <div className="text-4xl mb-3">🎵</div>
-              <h3 className="text-xl font-bold text-white mb-2">Audiograms</h3>
-              <p className="text-sm text-gray-400">Animated waveforms</p>
+              <div className="text-4xl mb-3">🎸</div>
+              <h3 className="text-xl font-bold text-white mb-2">Music Videos</h3>
+              <p className="text-sm text-gray-400">Creative visual storytelling</p>
             </div>
           </div>
 
           <div className="group relative">
             <div className="h-full p-6 rounded-3xl bg-gradient-to-br from-purple-900/20 to-pink-900/20 border border-white/10 hover:border-indigo-500/50 transition-all duration-500 cursor-pointer">
-              <div className="text-4xl mb-3">📝</div>
-              <h3 className="text-xl font-bold text-white mb-2">Captions</h3>
-              <p className="text-sm text-gray-400">Animated subtitles</p>
+              <div className="text-4xl mb-3">✨</div>
+              <h3 className="text-xl font-bold text-white mb-2">Custom Services</h3>
+              <p className="text-sm text-gray-400">Anything you need</p>
             </div>
           </div>
         </div>

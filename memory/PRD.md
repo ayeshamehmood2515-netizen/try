@@ -54,12 +54,17 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 - Ready for actual video URL integration
 
 **3. Portfolio Grid** (`/app/frontend/src/components/Portfolio.jsx`)
-- Dynamic toggle between **Instagram Reels** (8 items) and **YouTube Videos** (6 items)
-- View counts displayed on cards
+- Dynamic toggle between **Instagram Reels** (9 items) and **YouTube Videos** (5 items)
+- **Instagram Reels:** 9 self-hosted videos with autoplay loops (first 4 seconds), click-to-play full video with sound (focus mode blurs other videos)
+- **YouTube Section (Updated Feb 23, 2026):**
+  - 1 self-hosted Podcast Trailer (playable within page)
+  - 4 YouTube video links with thumbnails (Gaming x2, Educational, Vlog)
+  - YouTube videos open in new tab when clicked
+  - Color-coded category badges (red for Gaming, blue for Educational, green for Vlog)
+- View counts displayed on all cards
 - Hover effects with scale animations and play button overlay
 - Vertical 9:16 aspect ratio for Reels, landscape 16:9 for YouTube
-- Project cards with thumbnails, titles, descriptions, and tags
-- Purple accent borders on hover
+- "View All" button links to Google Drive portfolio (fixed using proper `<a>` tag)
 
 **4. About Section** (`/app/frontend/src/components/About.jsx`)
 - Interactive journey timeline with year buttons (2019, 2021, 2022, 2024)

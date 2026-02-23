@@ -587,13 +587,16 @@ const Portfolio = () => {
 
         {/* View more CTA */}
         <div className="mt-16 text-center">
-          <button 
-            onClick={() => window.open('https://drive.google.com/drive/folders/1v_esWq6zKQ_8syS3csyAMeHyOWS1Z0fG?usp=sharing', '_blank', 'noopener,noreferrer')}
-            className="group inline-flex items-center gap-3 px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-purple-500/50 rounded-2xl text-white font-semibold transition-all duration-300 cursor-pointer"
+          <a 
+            href="https://drive.google.com/drive/folders/1v_esWq6zKQ_8syS3csyAMeHyOWS1Z0fG?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-3 px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-purple-500/50 rounded-2xl text-white font-semibold transition-all duration-300"
+            data-testid="view-all-portfolio-btn"
           >
             <span className="text-lg">View All {activeView === 'reels' ? 'Reels' : 'Videos'}</span>
             <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300" />
-          </button>
+          </a>
         </div>
       </div>
     </section>

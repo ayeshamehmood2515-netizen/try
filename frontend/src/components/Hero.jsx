@@ -33,7 +33,7 @@ const Hero = () => {
     e.preventDefault();
     e.stopPropagation();
     try {
-      await navigator.clipboard.writeText('ayesha.mehmood2515@gmail.com');
+      await navigator.clipboard.writeText('mustafa.mehmood2515@gmail.com');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch (err) {
@@ -112,7 +112,7 @@ const Hero = () => {
                     <Mail className="w-5 h-5 text-purple-400 flex-shrink-0" />
                     <div className="flex-grow min-w-0">
                       <div className="font-semibold">Contact via Email</div>
-                      <div className="text-xs text-gray-400 truncate">ayesha.mehmood2515@gmail.com</div>
+                      <div className="text-xs text-gray-400 truncate">mustafa.mehmood2515@gmail.com</div>
                     </div>
                     <button 
                       onClick={copyEmail}

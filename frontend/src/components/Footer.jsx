@@ -89,7 +89,7 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-[#d987ff]/10 text-center">
           <p className="text-[#bbb] text-sm drop-shadow-md">
-            © {currentYear} Ayesha Mehmood. All rights reserved.
+            © {currentYear} Mustafa Mehmood. All rights reserved.
           </p>
         </div>
       </div>

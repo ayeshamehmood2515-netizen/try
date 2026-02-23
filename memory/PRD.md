@@ -211,5 +211,15 @@ Build a premium portfolio landing page for Ayesha Mehmood, a video editor specia
 
 ---
 **Status:** Frontend MVP Complete ✅  
-**Last Updated:** February 5, 2026  
-**Version:** 2.0
+**Last Updated:** February 23, 2026  
+**Version:** 2.1
+
+## Changelog
+
+### v2.1 (February 23, 2026)
+- Added YouTube section with 5 videos:
+  - 1 self-hosted Podcast Trailer (playable within page)
+  - 4 YouTube video links with thumbnails (Gaming x2, Educational, Vlog)
+- YouTube videos display with color-coded category badges
+- Fixed "View All" button - now uses proper `<a>` tag instead of `window.open()` to avoid popup blocker issues
+- Updated video count badge from "1" to "5" for YouTube tab

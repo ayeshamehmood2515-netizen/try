@@ -1,7 +1,7 @@
 // Mock data for AMStudios Portfolio
 
 export const heroData = {
-  title: "Ayesha Mehmood",
+  title: "Mustafa Mehmood",
   tagline: "Premium Reels & Video Editor",
   subtitle: "Turning Raw Footage Into Viral Content That Captivates Millions",
   ctaText: "Explore My Reels",
@@ -9,7 +9,7 @@ export const heroData = {
 };
 
 export const aboutData = {
-  name: "Ayesha Mehmood",
+  name: "Mustafa Mehmood",
   title: "Social Media Content Specialist & Video Editor",
   description: "Specializing in viral reels, engaging podcasts, and YouTube content that converts. I've helped creators and brands grow their audience through strategic editing that captures attention in the first 3 seconds and keeps viewers hooked till the end.",
   journey: [
@@ -206,7 +206,7 @@ export const testimonials = [
     role: "Content Creator",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=James",
     rating: 5,
-    text: "It was amazing to work with Ayesha; she communicated everything so clearly and made sure that what she delivered was perfect. I can't recommend her enough!",
+    text: "It was amazing to work with Mustafa; he communicated everything so clearly and made sure that what he delivered was perfect. I can't recommend him enough!",
     project: "Video Editing"
   },
   {
@@ -215,7 +215,7 @@ export const testimonials = [
     role: "YouTube Channel Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
     rating: 5,
-    text: "Ayesha has been absolutely phenomenal! Her work on the videos, shorts, and thumbnails has exceeded expectations across the board. She brings creativity, precision, and a strong sense of visual storytelling to every piece she touches. The thumbnails are eye-catching and on-brand, the shorts are engaging and well-paced, and the full videos are polished and professional. Her attention to detail and responsiveness make her a joy to collaborate with. Highly recommend her for any content creation needs!",
+    text: "Mustafa has been absolutely phenomenal! His work on the videos, shorts, and thumbnails has exceeded expectations across the board. He brings creativity, precision, and a strong sense of visual storytelling to every piece he touches. The thumbnails are eye-catching and on-brand, the shorts are engaging and well-paced, and the full videos are polished and professional. His attention to detail and responsiveness make him a joy to collaborate with. Highly recommend him for any content creation needs!",
     project: "Videos, Shorts & Thumbnails"
   },
   {
@@ -224,7 +224,7 @@ export const testimonials = [
     role: "Business Owner",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
     rating: 5,
-    text: "I'm really glad I got to work with Ayesha. She's always been available to adjust the schedule when I needed, and the quality of her work has been impeccable. She's open to feedback and never hesitated to make adjustments when asked. We've also built a nice connection along the way, which made the experience even better. Even on a weekend, when I asked for something a bit faster, she delivered without any issue. It's been a great experience overall!",
+    text: "I'm really glad I got to work with Mustafa. He's always been available to adjust the schedule when I needed, and the quality of his work has been impeccable. He's open to feedback and never hesitated to make adjustments when asked. We've also built a nice connection along the way, which made the experience even better. Even on a weekend, when I asked for something a bit faster, he delivered without any issue. It's been a great experience overall!",
     project: "Ongoing Content"
   },
   {
@@ -233,7 +233,7 @@ export const testimonials = [
     role: "Kids Channel Creator",
     avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
     rating: 5,
-    text: "Ayesha is an absolute gem to work with! From the very beginning, she impressed me with her professionalism, kindness, and incredible talent. She even went above and beyond by offering a free sample to showcase her skills—and I was sold instantly! I hired her to create multiple kids' videos and shorts, and she delivered each one with creativity, precision, and heart. She truly understood my vision and brought it to life beautifully. Her attention to detail and ability to capture exactly what I needed was nothing short of exceptional. If you're looking for someone who's not only skilled but also a joy to collaborate with, Ayesha is your go-to. I highly recommend her and will absolutely be working with her again!",
+    text: "Mustafa is an absolute gem to work with! From the very beginning, he impressed me with his professionalism, kindness, and incredible talent. He even went above and beyond by offering a free sample to showcase his skills—and I was sold instantly! I hired him to create multiple kids' videos and shorts, and he delivered each one with creativity, precision, and heart. He truly understood my vision and brought it to life beautifully. His attention to detail and ability to capture exactly what I needed was nothing short of exceptional. If you're looking for someone who's not only skilled but also a joy to collaborate with, Mustafa is your go-to. I highly recommend him and will absolutely be working with him again!",
     project: "Kids Videos & Shorts"
   },
   {
